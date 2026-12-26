@@ -3294,7 +3294,7 @@
     "categorySlug": "3rd-degree-injectable",
     "dosage": "100mg/ml",
     "form": "Injection (10ml Vial)",
-    "image": "https://3rd-degree.com/files/products/GrXMpESDDg1665720684.jpeg",
+    "image": "/products/3rd-degree/01-boldehyd/3rd-degree-boldehyd-100mg%20(1).png",
     "packaging": "10ml Multi-dose Vial",
     "specifications": {
       "Brand": "3rd Degree Pharmaceuticals",
@@ -3314,8 +3314,11 @@
     "isPopular": true,
     "genericName": "",
     "images": [
-      "https://3rd-degree.com/files/products/GrXMpESDDg1665720684.jpeg"
-    ]
+      "/products/3rd-degree/01-boldehyd/3rd-degree-boldehyd-100mg%20(1).png",
+      "/products/3rd-degree/01-boldehyd/3rd-degree-boldehyd-100mg%20(2).png",
+      "/products/3rd-degree/01-boldehyd/3RD-DEGREE-BOLDEHYD-100MG.png"
+    ],
+    "imageFolder": "public/products/3rd-degree/01-boldehyd"
   },
   {
     "id": "3rd-deg-461",
@@ -3324,7 +3327,7 @@
     "categorySlug": "3rd-degree-injectable",
     "dosage": "100mg/ml",
     "form": "Injection (10ml Vial)",
-    "image": "https://3rd-degree.com/files/products/8UhZMAArkS1651039474.jpg",
+    "image": "/products/3rd-degree/02-equipro-ir/images%20(1).jpg",
     "packaging": "10ml Multi-dose Vial",
     "specifications": {
       "Brand": "3rd Degree Pharmaceuticals",
@@ -3344,8 +3347,10 @@
     "isPopular": true,
     "genericName": "",
     "images": [
-      "https://3rd-degree.com/files/products/8UhZMAArkS1651039474.jpg"
-    ]
+      "/products/3rd-degree/02-equipro-ir/images%20(1).jpg",
+      "/products/3rd-degree/02-equipro-ir/images.jpg"
+    ],
+    "imageFolder": "public/products/3rd-degree/02-equipro-ir"
   },
   {
     "id": "3rd-deg-462",
@@ -3354,7 +3359,7 @@
     "categorySlug": "3rd-degree-injectable",
     "dosage": "100mg/ml",
     "form": "Injection (10ml Vial)",
-    "image": "https://3rd-degree.com/files/products/deayP74DtU1631522063.jpg",
+    "image": "/products/3rd-degree/03-decaphyl-100/3rd-Degree-Decaphyl-100-Nandr-Phenylpropionate.webp",
     "packaging": "10ml Multi-dose Vial",
     "specifications": {
       "Brand": "3rd Degree Pharmaceuticals",
@@ -3374,8 +3379,12 @@
     "isPopular": true,
     "genericName": "",
     "images": [
-      "https://3rd-degree.com/files/products/deayP74DtU1631522063.jpg"
-    ]
+      "/products/3rd-degree/03-decaphyl-100/3rd-Degree-Decaphyl-100-Nandr-Phenylpropionate.webp",
+      "/products/3rd-degree/03-decaphyl-100/product-jpeg-1000x1000%20(1).webp",
+      "/products/3rd-degree/03-decaphyl-100/product-jpeg-1000x1000%20(2).webp",
+      "/products/3rd-degree/03-decaphyl-100/product-jpeg-1000x1000.webp"
+    ],
+    "imageFolder": "public/products/3rd-degree/03-decaphyl-100"
   },
   {
     "id": "3rd-deg-463",
@@ -3384,7 +3393,7 @@
     "categorySlug": "3rd-degree-injectable",
     "dosage": "250mg/ml",
     "form": "Injection (10ml Vial)",
-    "image": "https://3rd-degree.com/files/products/kFWklDGD131635401438.jpeg",
+    "image": "/products/3rd-degree/04-deca-d250/3rd-degree-deca-250mg%20(1).jpeg",
     "packaging": "10ml Multi-dose Vial",
     "specifications": {
       "Brand": "3rd Degree Pharmaceuticals",
@@ -3404,8 +3413,12 @@
     "isPopular": true,
     "genericName": "",
     "images": [
-      "https://3rd-degree.com/files/products/kFWklDGD131635401438.jpeg"
-    ]
+      "/products/3rd-degree/04-deca-d250/3rd-degree-deca-250mg%20(1).jpeg",
+      "/products/3rd-degree/04-deca-d250/3rd-degree-deca-250mg.jpeg",
+      "/products/3rd-degree/04-deca-d250/3rd-degree-deca-d250-nandrolone-decanoate-1000x1000%20(1).webp",
+      "/products/3rd-degree/04-deca-d250/3rd-degree-deca-d250-nandrolone-decanoate-1000x1000.webp"
+    ],
+    "imageFolder": "public/products/3rd-degree/04-deca-d250"
   },
   {
     "id": "3rd-deg-464",
@@ -3414,7 +3427,7 @@
     "categorySlug": "3rd-degree-injectable",
     "dosage": "250mg/ml",
     "form": "Injection (10ml Vial)",
-    "image": "https://3rd-degree.com/files/products/7VWZ6nivCV1635401357.jpeg",
+    "image": "/products/3rd-degree/05-bold-e250/3RD-DEGREE-BOLDE-250MG.png",
     "packaging": "10ml Multi-dose Vial",
     "specifications": {
       "Brand": "3rd Degree Pharmaceuticals",
@@ -3434,8 +3447,10 @@
     "isPopular": true,
     "genericName": "",
     "images": [
-      "https://3rd-degree.com/files/products/7VWZ6nivCV1635401357.jpeg"
-    ]
+      "/products/3rd-degree/05-bold-e250/3RD-DEGREE-BOLDE-250MG.png",
+      "/products/3rd-degree/05-bold-e250/product-jpeg-1000x1000.webp"
+    ],
+    "imageFolder": "public/products/3rd-degree/05-bold-e250"
   },
   {
     "id": "3rd-deg-465",
@@ -3444,7 +3459,7 @@
     "categorySlug": "3rd-degree-injectable",
     "dosage": "250mg/ml",
     "form": "Injection (10ml Vial)",
-    "image": "https://3rd-degree.com/files/products/OCY4ZpXywN1635401279.jpeg",
+    "image": "/products/3rd-degree/06-cypione-t250/1.webp",
     "packaging": "10ml Multi-dose Vial",
     "specifications": {
       "Brand": "3rd Degree Pharmaceuticals",
@@ -3464,8 +3479,11 @@
     "isPopular": true,
     "genericName": "",
     "images": [
-      "https://3rd-degree.com/files/products/OCY4ZpXywN1635401279.jpeg"
-    ]
+      "/products/3rd-degree/06-cypione-t250/1.webp",
+      "/products/3rd-degree/06-cypione-t250/product-jpeg-1000x1000%20(1).webp",
+      "/products/3rd-degree/06-cypione-t250/product-jpeg-1000x1000%20(2).webp"
+    ],
+    "imageFolder": "public/products/3rd-degree/06-cypione-t250"
   },
   {
     "id": "3rd-deg-466",
@@ -3474,7 +3492,7 @@
     "categorySlug": "3rd-degree-injectable",
     "dosage": "250mg/ml",
     "form": "Injection (10ml Vial)",
-    "image": "https://3rd-degree.com/files/products/SrQUIgeCKD1635401175.jpeg",
+    "image": "/products/3rd-degree/07-enantha-t250/1.webp",
     "packaging": "10ml Multi-dose Vial",
     "specifications": {
       "Brand": "3rd Degree Pharmaceuticals",
@@ -3494,8 +3512,14 @@
     "isPopular": true,
     "genericName": "",
     "images": [
-      "https://3rd-degree.com/files/products/SrQUIgeCKD1635401175.jpeg"
-    ]
+      "/products/3rd-degree/07-enantha-t250/1.webp",
+      "/products/3rd-degree/07-enantha-t250/2.webp",
+      "/products/3rd-degree/07-enantha-t250/3.webp",
+      "/products/3rd-degree/07-enantha-t250/prod-20261025-1447061331708626475426056-jpg-1000x1000.webp",
+      "/products/3rd-degree/07-enantha-t250/product-1000x1000.webp",
+      "/products/3rd-degree/07-enantha-t250/product-jpeg-1000x1000.webp"
+    ],
+    "imageFolder": "public/products/3rd-degree/07-enantha-t250"
   },
   {
     "id": "3rd-deg-467",
@@ -3504,7 +3528,7 @@
     "categorySlug": "3rd-degree-injectable",
     "dosage": "100mg/ml",
     "form": "Injection (10ml Vial)",
-    "image": "https://3rd-degree.com/files/products/gbF15x0F0c1635401078.jpeg",
+    "image": "/products/3rd-degree/08-masteron-e100/3rd-degree-masteron-e-100mg%20(1).jpeg",
     "packaging": "10ml Multi-dose Vial",
     "specifications": {
       "Brand": "3rd Degree Pharmaceuticals",
@@ -3524,8 +3548,11 @@
     "isPopular": true,
     "genericName": "",
     "images": [
-      "https://3rd-degree.com/files/products/gbF15x0F0c1635401078.jpeg"
-    ]
+      "/products/3rd-degree/08-masteron-e100/3rd-degree-masteron-e-100mg%20(1).jpeg",
+      "/products/3rd-degree/08-masteron-e100/3RD-DEGREE-MASTERON-E-100MG%20(2).jpeg",
+      "/products/3rd-degree/08-masteron-e100/3RD-DEGREE-MASTERON-E-100MG.jpeg"
+    ],
+    "imageFolder": "public/products/3rd-degree/08-masteron-e100"
   },
   {
     "id": "3rd-deg-468",
@@ -3534,7 +3561,7 @@
     "categorySlug": "3rd-degree-injectable",
     "dosage": "100mg/ml",
     "form": "Injection (10ml Vial)",
-    "image": "https://3rd-degree.com/files/products/3HyQEOG5Kz1635400962.jpeg",
+    "image": "/products/3rd-degree/09-primobolan-e100/1.jpeg",
     "packaging": "10ml Multi-dose Vial",
     "specifications": {
       "Brand": "3rd Degree Pharmaceuticals",
@@ -3554,8 +3581,14 @@
     "isPopular": true,
     "genericName": "",
     "images": [
-      "https://3rd-degree.com/files/products/3HyQEOG5Kz1635400962.jpeg"
-    ]
+      "/products/3rd-degree/09-primobolan-e100/1.jpeg",
+      "/products/3rd-degree/09-primobolan-e100/2.jpeg",
+      "/products/3rd-degree/09-primobolan-e100/prod-20260820-2308308201852058150386632-jpg-1000x1000.webp",
+      "/products/3rd-degree/09-primobolan-e100/product-jpeg-1000x1000%20(1).webp",
+      "/products/3rd-degree/09-primobolan-e100/product-jpeg-1000x1000%20(2).webp",
+      "/products/3rd-degree/09-primobolan-e100/product-jpeg-1000x1000.webp"
+    ],
+    "imageFolder": "public/products/3rd-degree/09-primobolan-e100"
   },
   {
     "id": "3rd-deg-469",
@@ -3564,7 +3597,7 @@
     "categorySlug": "3rd-degree-injectable",
     "dosage": "100mg/ml",
     "form": "Injection (10ml Vial)",
-    "image": "https://3rd-degree.com/files/products/o0iiKGv4Y31635400864.jpeg",
+    "image": "/products/3rd-degree/10-propione-t100/3rd-degree-test-p-100mg%20(1).jpeg",
     "packaging": "10ml Multi-dose Vial",
     "specifications": {
       "Brand": "3rd Degree Pharmaceuticals",
@@ -3584,8 +3617,10 @@
     "isPopular": true,
     "genericName": "",
     "images": [
-      "https://3rd-degree.com/files/products/o0iiKGv4Y31635400864.jpeg"
-    ]
+      "/products/3rd-degree/10-propione-t100/3rd-degree-test-p-100mg%20(1).jpeg",
+      "/products/3rd-degree/10-propione-t100/3rd-degree-test-p-100mg.jpeg"
+    ],
+    "imageFolder": "public/products/3rd-degree/10-propione-t100"
   },
   {
     "id": "3rd-deg-470",
@@ -3594,7 +3629,7 @@
     "categorySlug": "3rd-degree-injectable",
     "dosage": "100mg/ml",
     "form": "Injection (10ml Vial)",
-    "image": "https://3rd-degree.com/files/products/3AIiuiUbAU1635401514.jpeg",
+    "image": "/products/3rd-degree/11-winstrol-100/prod-20260820-2035532747502112354706442-jpg-1000x1000.webp",
     "packaging": "10ml Multi-dose Vial",
     "specifications": {
       "Brand": "3rd Degree Pharmaceuticals",
@@ -3614,8 +3649,12 @@
     "isPopular": true,
     "genericName": "",
     "images": [
-      "https://3rd-degree.com/files/products/3AIiuiUbAU1635401514.jpeg"
-    ]
+      "/products/3rd-degree/11-winstrol-100/prod-20260820-2035532747502112354706442-jpg-1000x1000.webp",
+      "/products/3rd-degree/11-winstrol-100/product-jpeg-1000x1000%20(1).webp",
+      "/products/3rd-degree/11-winstrol-100/product-jpeg-1000x1000%20(2).webp",
+      "/products/3rd-degree/11-winstrol-100/product-jpeg-1000x1000.webp"
+    ],
+    "imageFolder": "public/products/3rd-degree/11-winstrol-100"
   },
   {
     "id": "3rd-deg-471",
@@ -3624,7 +3663,7 @@
     "categorySlug": "3rd-degree-injectable",
     "dosage": "250mg/ml",
     "form": "Injection (10ml Vial)",
-    "image": "https://3rd-degree.com/files/products/ps9t7OoH5A1635400771.jpeg",
+    "image": "/products/3rd-degree/12-sustanon-t250/product-jpeg-500x500.webp",
     "packaging": "10ml Multi-dose Vial",
     "specifications": {
       "Brand": "3rd Degree Pharmaceuticals",
@@ -3644,8 +3683,11 @@
     "isPopular": true,
     "genericName": "",
     "images": [
-      "https://3rd-degree.com/files/products/ps9t7OoH5A1635400771.jpeg"
-    ]
+      "/products/3rd-degree/12-sustanon-t250/product-jpeg-500x500.webp",
+      "/products/3rd-degree/12-sustanon-t250/product-jpeg-1000x1000.webp",
+      "/products/3rd-degree/12-sustanon-t250/whatsapp-image-2023-03-13-at-10-27-32-am-1--1000x1000.webp"
+    ],
+    "imageFolder": "public/products/3rd-degree/12-sustanon-t250"
   },
   {
     "id": "3rd-deg-472",
@@ -3654,7 +3696,7 @@
     "categorySlug": "3rd-degree-injectable",
     "dosage": "100mg/ml",
     "form": "Injection (10ml Vial)",
-    "image": "https://3rd-degree.com/files/products/a5NCDlvFRK1635400679.jpeg",
+    "image": "/products/3rd-degree/13-trenbol-a100/3rd-degree-trenbol-a-100mg-10ml-1000x1000.webp",
     "packaging": "10ml Multi-dose Vial",
     "specifications": {
       "Brand": "3rd Degree Pharmaceuticals",
@@ -3674,8 +3716,13 @@
     "isPopular": true,
     "genericName": "",
     "images": [
-      "https://3rd-degree.com/files/products/a5NCDlvFRK1635400679.jpeg"
-    ]
+      "/products/3rd-degree/13-trenbol-a100/3rd-degree-trenbol-a-100mg-10ml-1000x1000.webp",
+      "/products/3rd-degree/13-trenbol-a100/trenbol-a100-trenbolone-acetate-tren-a-3-degree-1000x1000.webp",
+      "/products/3rd-degree/13-trenbol-a100/trenbolone-acetate-injection-3rd-degree-1000x1000%20(1).webp",
+      "/products/3rd-degree/13-trenbol-a100/trenbolone-acetate-injection-3rd-degree-1000x1000%20(2).webp",
+      "/products/3rd-degree/13-trenbol-a100/trenbolone-acetate-injection-3rd-degree-1000x1000.webp"
+    ],
+    "imageFolder": "public/products/3rd-degree/13-trenbol-a100"
   },
   {
     "id": "3rd-deg-473",
@@ -3684,7 +3731,7 @@
     "categorySlug": "3rd-degree-injectable",
     "dosage": "200mg/ml",
     "form": "Injection (10ml Vial)",
-    "image": "https://3rd-degree.com/files/products/uNz9uP9rMO1635400426.jpeg",
+    "image": "/products/3rd-degree/14-trenbol-e200/images.jpg",
     "packaging": "10ml Multi-dose Vial",
     "specifications": {
       "Brand": "3rd Degree Pharmaceuticals",
@@ -3704,8 +3751,12 @@
     "isPopular": true,
     "genericName": "",
     "images": [
-      "https://3rd-degree.com/files/products/uNz9uP9rMO1635400426.jpeg"
-    ]
+      "/products/3rd-degree/14-trenbol-e200/images.jpg",
+      "/products/3rd-degree/14-trenbol-e200/product-jpeg-1000x1000%20(1).webp",
+      "/products/3rd-degree/14-trenbol-e200/product-jpeg-1000x1000%20(2).webp",
+      "/products/3rd-degree/14-trenbol-e200/product-jpeg-1000x1000.webp"
+    ],
+    "imageFolder": "public/products/3rd-degree/14-trenbol-e200"
   },
   {
     "id": "3rd-deg-474",
@@ -3714,7 +3765,7 @@
     "categorySlug": "3rd-degree-injectable",
     "dosage": "100mg/ml",
     "form": "Injection (10ml Vial)",
-    "image": "https://3rd-degree.com/files/products/4HhPDIK8Jy1631529589.jpg",
+    "image": "/products/3rd-degree/15-trenbol-s100/1.jpg",
     "packaging": "10ml Multi-dose Vial",
     "specifications": {
       "Brand": "3rd Degree Pharmaceuticals",
@@ -3734,8 +3785,9 @@
     "isPopular": true,
     "genericName": "",
     "images": [
-      "https://3rd-degree.com/files/products/4HhPDIK8Jy1631529589.jpg"
-    ]
+      "/products/3rd-degree/15-trenbol-s100/1.jpg"
+    ],
+    "imageFolder": "public/products/3rd-degree/15-trenbol-s100"
   },
   {
     "id": "3rd-deg-475",
@@ -3744,7 +3796,7 @@
     "categorySlug": "3rd-degree-injectable",
     "dosage": "100mg/ml",
     "form": "Injection (10ml Vial)",
-    "image": "https://3rd-degree.com/files/products/EA6mG7dRPG1635401861.jpeg",
+    "image": "/products/3rd-degree/16-testro-s100/product-jpeg-1000x1000%20(1).webp",
     "packaging": "10ml Multi-dose Vial",
     "specifications": {
       "Brand": "3rd Degree Pharmaceuticals",
@@ -3764,8 +3816,13 @@
     "isPopular": true,
     "genericName": "",
     "images": [
-      "https://3rd-degree.com/files/products/EA6mG7dRPG1635401861.jpeg"
-    ]
+      "/products/3rd-degree/16-testro-s100/product-jpeg-1000x1000%20(1).webp",
+      "/products/3rd-degree/16-testro-s100/product-jpeg-1000x1000%20(2).webp",
+      "/products/3rd-degree/16-testro-s100/product-jpeg-1000x1000%20(3).webp",
+      "/products/3rd-degree/16-testro-s100/product-jpeg-1000x1000%20(4).webp",
+      "/products/3rd-degree/16-testro-s100/product-jpeg-1000x1000.webp"
+    ],
+    "imageFolder": "public/products/3rd-degree/16-testro-s100"
   },
   {
     "id": "3rd-deg-476",
@@ -3774,7 +3831,7 @@
     "categorySlug": "3rd-degree-injectable",
     "dosage": "100mg/ml",
     "form": "Injection (10ml Vial)",
-    "image": "https://3rd-degree.com/files/products/wOGyFKFIXC1631522162.jpg",
+    "image": "/products/3rd-degree/17-metatren-100/1.jpg",
     "packaging": "10ml Multi-dose Vial",
     "specifications": {
       "Brand": "3rd Degree Pharmaceuticals",
@@ -3794,8 +3851,13 @@
     "isPopular": true,
     "genericName": "",
     "images": [
-      "https://3rd-degree.com/files/products/wOGyFKFIXC1631522162.jpg"
-    ]
+      "/products/3rd-degree/17-metatren-100/1.jpg",
+      "/products/3rd-degree/17-metatren-100/whatsapp-image-2024-01-05-at-4-47-22-pm-1-1000x1000.webp",
+      "/products/3rd-degree/17-metatren-100/whatsapp-image-2024-01-05-at-4-47-22-pm-2-1000x1000.webp",
+      "/products/3rd-degree/17-metatren-100/whatsapp-image-2024-01-05-at-4-47-22-pm-1000x1000.webp",
+      "/products/3rd-degree/17-metatren-100/whatsapp-image-2024-01-05-at-4-47-23-pm-1000x1000.webp"
+    ],
+    "imageFolder": "public/products/3rd-degree/17-metatren-100"
   },
   {
     "id": "3rd-deg-477",
@@ -3804,7 +3866,7 @@
     "categorySlug": "3rd-degree-injectable",
     "dosage": "150mg/ml",
     "form": "Injection (10ml Vial)",
-    "image": "https://3rd-degree.com/files/products/SxhNtE326p1631522229.jpg",
+    "image": "/products/3rd-degree/18-megatren-3d/prod-20260820-2306562791851936409539888-jpg-1000x1000.webp",
     "packaging": "10ml Multi-dose Vial",
     "specifications": {
       "Brand": "3rd Degree Pharmaceuticals",
@@ -3824,8 +3886,12 @@
     "isPopular": true,
     "genericName": "",
     "images": [
-      "https://3rd-degree.com/files/products/SxhNtE326p1631522229.jpg"
-    ]
+      "/products/3rd-degree/18-megatren-3d/prod-20260820-2306562791851936409539888-jpg-1000x1000.webp",
+      "/products/3rd-degree/18-megatren-3d/product-jpeg-1000x1000%20(1).webp",
+      "/products/3rd-degree/18-megatren-3d/product-jpeg-1000x1000%20(2).webp",
+      "/products/3rd-degree/18-megatren-3d/product-jpeg-1000x1000.webp"
+    ],
+    "imageFolder": "public/products/3rd-degree/18-megatren-3d"
   },
   {
     "id": "3rd-deg-478",
@@ -3834,7 +3900,7 @@
     "categorySlug": "3rd-degree-injectable",
     "dosage": "600mg/ml",
     "form": "Injection (10ml Vial)",
-    "image": "https://3rd-degree.com/files/products/T7Y9Y0RryW1633503450.jpeg",
+    "image": "/products/3rd-degree/19-megaton-600/1.jpeg",
     "packaging": "10ml Multi-dose Vial",
     "specifications": {
       "Brand": "3rd Degree Pharmaceuticals",
@@ -3854,8 +3920,14 @@
     "isPopular": true,
     "genericName": "",
     "images": [
-      "https://3rd-degree.com/files/products/T7Y9Y0RryW1633503450.jpeg"
-    ]
+      "/products/3rd-degree/19-megaton-600/1.jpeg",
+      "/products/3rd-degree/19-megaton-600/2.jpeg",
+      "/products/3rd-degree/19-megaton-600/prod-20260820-2049592062755208823088993-jpg-1000x1000.webp",
+      "/products/3rd-degree/19-megaton-600/product-jpeg-1000x1000%20(1).webp",
+      "/products/3rd-degree/19-megaton-600/product-jpeg-1000x1000%20(2).webp",
+      "/products/3rd-degree/19-megaton-600/product-jpeg-1000x1000.webp"
+    ],
+    "imageFolder": "public/products/3rd-degree/19-megaton-600"
   },
   {
     "id": "3rd-deg-479",
@@ -3864,7 +3936,7 @@
     "categorySlug": "3rd-degree-injectable",
     "dosage": "225mg/ml",
     "form": "Injection (10ml Vial)",
-    "image": "https://3rd-degree.com/files/products/Nr6ZsVVdHs1633503055.jpeg",
+    "image": "/products/3rd-degree/20-blade/1.jpg",
     "packaging": "10ml Multi-dose Vial",
     "specifications": {
       "Brand": "3rd Degree Pharmaceuticals",
@@ -3884,8 +3956,13 @@
     "isPopular": true,
     "genericName": "",
     "images": [
-      "https://3rd-degree.com/files/products/Nr6ZsVVdHs1633503055.jpeg"
-    ]
+      "/products/3rd-degree/20-blade/1.jpg",
+      "/products/3rd-degree/20-blade/product-jpeg-1000x1000%20(1).webp",
+      "/products/3rd-degree/20-blade/product-jpeg-1000x1000%20(2).webp",
+      "/products/3rd-degree/20-blade/product-jpeg-1000x1000%20(3).webp",
+      "/products/3rd-degree/20-blade/product-jpeg-1000x1000.webp"
+    ],
+    "imageFolder": "public/products/3rd-degree/20-blade"
   },
   {
     "id": "3rd-deg-480",
@@ -3894,7 +3971,7 @@
     "categorySlug": "3rd-degree-injectable",
     "dosage": "300mg/ml",
     "form": "Injection (10ml Vial)",
-    "image": "https://3rd-degree.com/files/products/6dF1TS2Bxz1633503362.jpeg",
+    "image": "/products/3rd-degree/21-inferno/1.webp",
     "packaging": "10ml Multi-dose Vial",
     "specifications": {
       "Brand": "3rd Degree Pharmaceuticals",
@@ -3914,8 +3991,14 @@
     "isPopular": true,
     "genericName": "",
     "images": [
-      "https://3rd-degree.com/files/products/6dF1TS2Bxz1633503362.jpeg"
-    ]
+      "/products/3rd-degree/21-inferno/1.webp",
+      "/products/3rd-degree/21-inferno/75mg-3-degree-inferno-cutting-blend-injection-1000x1000%20(1).webp",
+      "/products/3rd-degree/21-inferno/75mg-3-degree-inferno-cutting-blend-injection-1000x1000%20(2).webp",
+      "/products/3rd-degree/21-inferno/product-jpeg-1000x1000%20(1).webp",
+      "/products/3rd-degree/21-inferno/product-jpeg-1000x1000%20(2).webp",
+      "/products/3rd-degree/21-inferno/product-jpeg-1000x1000.webp"
+    ],
+    "imageFolder": "public/products/3rd-degree/21-inferno"
   },
   {
     "id": "3rd-deg-481",
@@ -3924,7 +4007,7 @@
     "categorySlug": "3rd-degree-injectable",
     "dosage": "500mg/ml",
     "form": "Injection (10ml Vial)",
-    "image": "https://3rd-degree.com/files/products/wHwEFs4mdB1633503283.jpeg",
+    "image": "/products/3rd-degree/22-bulk-bomba/1.png",
     "packaging": "10ml Multi-dose Vial",
     "specifications": {
       "Brand": "3rd Degree Pharmaceuticals",
@@ -3944,8 +4027,13 @@
     "isPopular": true,
     "genericName": "",
     "images": [
-      "https://3rd-degree.com/files/products/wHwEFs4mdB1633503283.jpeg"
-    ]
+      "/products/3rd-degree/22-bulk-bomba/1.png",
+      "/products/3rd-degree/22-bulk-bomba/prod-20260820-2044038460332254119858514-jpg-1000x1000.webp",
+      "/products/3rd-degree/22-bulk-bomba/product-jpeg-1000x1000%20(1).webp",
+      "/products/3rd-degree/22-bulk-bomba/product-jpeg-1000x1000%20(2).webp",
+      "/products/3rd-degree/22-bulk-bomba/product-jpeg-1000x1000.webp"
+    ],
+    "imageFolder": "public/products/3rd-degree/22-bulk-bomba"
   },
   {
     "id": "3rd-deg-482",
@@ -3954,7 +4042,7 @@
     "categorySlug": "3rd-degree-injectable",
     "dosage": "150mg/ml",
     "form": "Injection (10ml Vial)",
-    "image": "https://3rd-degree.com/files/products/oLfWkQbUDn1631529413.jpg",
+    "image": "/products/3rd-degree/23-rhino-twt/1.jpeg",
     "packaging": "10ml Multi-dose Vial",
     "specifications": {
       "Brand": "3rd Degree Pharmaceuticals",
@@ -3974,8 +4062,14 @@
     "isPopular": true,
     "genericName": "",
     "images": [
-      "https://3rd-degree.com/files/products/oLfWkQbUDn1631529413.jpg"
-    ]
+      "/products/3rd-degree/23-rhino-twt/1.jpeg",
+      "/products/3rd-degree/23-rhino-twt/2.webp",
+      "/products/3rd-degree/23-rhino-twt/3.webp",
+      "/products/3rd-degree/23-rhino-twt/4.webp",
+      "/products/3rd-degree/23-rhino-twt/5.webp",
+      "/products/3rd-degree/23-rhino-twt/6.webp"
+    ],
+    "imageFolder": "public/products/3rd-degree/23-rhino-twt"
   },
   {
     "id": "3rd-deg-483",
@@ -3984,7 +4078,7 @@
     "categorySlug": "3rd-degree-injectable",
     "dosage": "700mg/ml",
     "form": "Injection (10ml Vial)",
-    "image": "https://3rd-degree.com/files/products/z08x9n44zH1633017866.jpeg",
+    "image": "/products/3rd-degree/24-kong-700/1.jpg",
     "packaging": "10ml Multi-dose Vial",
     "specifications": {
       "Brand": "3rd Degree Pharmaceuticals",
@@ -4004,8 +4098,15 @@
     "isPopular": true,
     "genericName": "",
     "images": [
-      "https://3rd-degree.com/files/products/z08x9n44zH1633017866.jpeg"
-    ]
+      "/products/3rd-degree/24-kong-700/1.jpg",
+      "/products/3rd-degree/24-kong-700/2.webp",
+      "/products/3rd-degree/24-kong-700/3.webp",
+      "/products/3rd-degree/24-kong-700/4.webp",
+      "/products/3rd-degree/24-kong-700/5.webp",
+      "/products/3rd-degree/24-kong-700/6.webp",
+      "/products/3rd-degree/24-kong-700/7.webp"
+    ],
+    "imageFolder": "public/products/3rd-degree/24-kong-700"
   },
   {
     "name": "PHARMAQO Labs Retatrutide 10mg (Triple Agonist GIP/GLP-1/Glucagon)",

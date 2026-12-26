@@ -148,13 +148,13 @@ export default function ProductModal({ product, onClose, onAddToRfq, isInRfq }) 
 
               {/* Thumbnails list if multiple images available */}
               {images.length > 1 && (
-                <div className="flex items-center gap-2 justify-center pt-1">
+                <div className="flex flex-wrap items-center gap-2 justify-center pt-1">
                   {images.map((img, idx) => (
                     <button
                       key={idx}
                       type="button"
                       onClick={() => setActiveImgIdx(idx)}
-                      className={`w-14 h-14 rounded-xl border-2 p-1 bg-white overflow-hidden transition-all ${
+                      className={`w-12 h-12 rounded-xl border-2 p-1 bg-white overflow-hidden transition-all flex-shrink-0 ${
                         activeImgIdx === idx 
                           ? 'border-brand-blue shadow-sm scale-105' 
                           : 'border-slate-200 opacity-60 hover:opacity-100 hover:border-slate-300'

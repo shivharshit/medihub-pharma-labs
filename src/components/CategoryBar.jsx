@@ -16,7 +16,7 @@ const iconMap = {
   Sun
 };
 
-export default function CategoryBar({ categories, selectedCategory, onSelectCategory, totalProducts = 598 }) {
+export default function CategoryBar({ categories, selectedCategory, onSelectCategory, totalProducts = 730 }) {
   const { t } = useTranslation();
   const scrollRef = useRef(null);
 
@@ -28,13 +28,13 @@ export default function CategoryBar({ categories, selectedCategory, onSelectCate
   };
 
   return (
-    <div className="bg-white/95 backdrop-blur-md border-b border-slate-200 sticky top-[73px] z-30 shadow-xs py-2.5 px-4">
+    <div className="bg-white/95 backdrop-blur-md border-b border-slate-200/90 sticky top-[73px] z-30 shadow-xs py-2.5 px-4">
       <div className="max-w-7xl mx-auto flex items-center gap-2">
         
         {/* Left Arrow (Desktop) */}
         <button
           onClick={() => scroll('left')}
-          className="hidden md:flex items-center justify-center w-7 h-7 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 hover:text-slate-900 transition-colors flex-shrink-0 shadow-xs"
+          className="hidden md:flex items-center justify-center w-8 h-8 rounded-full bg-white border border-slate-200 hover:border-sky-400 hover:bg-sky-50 text-slate-600 hover:text-[#0b2e59] transition-colors flex-shrink-0 shadow-xs"
           title="Scroll Left"
         >
           <ChevronLeft className="w-4 h-4" />
@@ -46,16 +46,16 @@ export default function CategoryBar({ categories, selectedCategory, onSelectCate
           {/* All Categories Pill */}
           <button
             onClick={() => onSelectCategory('all')}
-            className={`flex items-center gap-1.5 px-3.5 py-2 rounded-full font-semibold whitespace-nowrap transition-all flex-shrink-0 ${
+            className={`flex items-center gap-1.5 px-3.5 py-2 rounded-full font-semibold whitespace-nowrap transition-all flex-shrink-0 border ${
               selectedCategory === 'all'
-                ? 'bg-brand-blue text-white shadow-md'
-                : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+                ? 'bg-gradient-to-r from-[#0b2e59] to-[#0284c7] text-white border-transparent shadow-sm'
+                : 'bg-white text-slate-700 border-slate-200 hover:border-sky-400 hover:text-[#0b2e59] hover:bg-sky-50/50'
             }`}
           >
-            <Layers className="w-3.5 h-3.5" />
+            <Layers className={`w-3.5 h-3.5 ${selectedCategory === 'all' ? 'text-teal-300' : 'text-[#0284c7]'}`} />
             <span>{t('nav.allCategories')}</span>
-            <span className={`text-[10px] px-1.5 py-0.2 rounded-full font-mono font-bold ${
-              selectedCategory === 'all' ? 'bg-white/20 text-white' : 'bg-slate-200 text-slate-700'
+            <span className={`text-[10px] px-1.5 py-0.5 rounded-full font-mono font-bold ${
+              selectedCategory === 'all' ? 'bg-white/20 text-white' : 'bg-slate-100 text-slate-600'
             }`}>
               {totalProducts}
             </span>
@@ -70,16 +70,16 @@ export default function CategoryBar({ categories, selectedCategory, onSelectCate
               <button
                 key={cat.id}
                 onClick={() => onSelectCategory(cat.name)}
-                className={`flex items-center gap-1.5 px-3.5 py-2 rounded-full font-medium whitespace-nowrap transition-all flex-shrink-0 ${
+                className={`flex items-center gap-1.5 px-3.5 py-2 rounded-full whitespace-nowrap transition-all flex-shrink-0 border ${
                   isSelected
-                    ? 'bg-brand-blue text-white shadow-md font-semibold'
-                    : 'bg-slate-100 text-slate-700 hover:bg-slate-200 hover:text-slate-900'
+                    ? 'bg-gradient-to-r from-[#0b2e59] to-[#0284c7] text-white border-transparent shadow-sm font-semibold'
+                    : 'bg-white text-slate-700 border-slate-200 hover:border-sky-400 hover:text-[#0b2e59] hover:bg-sky-50/50 font-medium'
                 }`}
               >
-                <IconComp className={`w-3.5 h-3.5 ${isSelected ? 'text-white' : 'text-brand-blue'}`} />
+                <IconComp className={`w-3.5 h-3.5 ${isSelected ? 'text-teal-300' : 'text-[#0284c7]'}`} />
                 <span>{cat.name}</span>
-                <span className={`text-[10px] px-1.5 py-0.2 rounded-full font-mono ${
-                  isSelected ? 'bg-white/20 text-white' : 'bg-slate-200 text-slate-600'
+                <span className={`text-[10px] px-1.5 py-0.5 rounded-full font-mono ${
+                  isSelected ? 'bg-white/20 text-white' : 'bg-slate-100 text-slate-600'
                 }`}>
                   {cat.count}
                 </span>
@@ -91,7 +91,7 @@ export default function CategoryBar({ categories, selectedCategory, onSelectCate
         {/* Right Arrow (Desktop) */}
         <button
           onClick={() => scroll('right')}
-          className="hidden md:flex items-center justify-center w-7 h-7 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 hover:text-slate-900 transition-colors flex-shrink-0 shadow-xs"
+          className="hidden md:flex items-center justify-center w-8 h-8 rounded-full bg-white border border-slate-200 hover:border-sky-400 hover:bg-sky-50 text-slate-600 hover:text-[#0b2e59] transition-colors flex-shrink-0 shadow-xs"
           title="Scroll Right"
         >
           <ChevronRight className="w-4 h-4" />

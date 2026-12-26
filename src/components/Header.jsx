@@ -139,7 +139,9 @@ export default function Header({
                     }`}
                   >
                     <span>{t('categories.allFormulations')}</span>
-                    <span className="text-slate-400 font-mono">598+</span>
+                    <span className="text-slate-400 font-mono">
+                      {categories.reduce((sum, c) => sum + (c.count || 0), 0)}+
+                    </span>
                   </button>
                   {categories.map((cat) => (
                     <button

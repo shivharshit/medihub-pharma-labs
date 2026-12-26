@@ -1,99 +1,79 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { 
   Sparkles, Flame, Syringe, Dna, Dumbbell, Pill, ArrowRight, ShieldCheck, 
-  ChevronRight, Award, Zap, Layers, CheckCircle2, ArrowUpRight
+  ChevronRight, Award, Zap, Layers, CheckCircle2, ArrowUpRight, ChevronDown
 } from 'lucide-react';
 
 const brandConfigs = {
   'shree-venkatesh-injections': {
     badge: 'Injectables',
-    themeColor: 'rose',
-    badgeClass: 'bg-rose-50 text-rose-700 border-rose-200',
-    iconClass: 'bg-rose-100 text-rose-600',
-    borderHover: 'hover:border-rose-400 hover:shadow-rose-500/10',
-    btnClass: 'bg-rose-50 text-rose-700 hover:bg-rose-600 hover:text-white',
-    tag: '100% Authentic Ampoules & Vials'
+    badgeClass: 'bg-sky-50 text-sky-800 border-sky-200/80',
+    iconClass: 'bg-gradient-to-br from-[#0b2e59] to-[#0284c7] text-white',
+    borderHover: 'hover:border-sky-400/80 hover:shadow-sky-900/10',
+    tag: 'Authentic Ampoules & Vials'
   },
   'shree-venkatesh-tablets': {
     badge: 'Oral Tablets',
-    themeColor: 'teal',
-    badgeClass: 'bg-teal-50 text-teal-700 border-teal-200',
-    iconClass: 'bg-teal-100 text-teal-600',
-    borderHover: 'hover:border-teal-400 hover:shadow-teal-500/10',
-    btnClass: 'bg-teal-50 text-teal-700 hover:bg-teal-600 hover:text-white',
+    badgeClass: 'bg-teal-50 text-teal-800 border-teal-200/80',
+    iconClass: 'bg-gradient-to-br from-[#0f5f68] to-[#0d9488] text-white',
+    borderHover: 'hover:border-teal-400/80 hover:shadow-teal-900/10',
     tag: 'Blister-Sealed Formulations'
   },
   'roger-pharma': {
     badge: 'European Standard',
-    themeColor: 'sky',
-    badgeClass: 'bg-sky-50 text-sky-700 border-sky-200',
-    iconClass: 'bg-sky-100 text-sky-600',
-    borderHover: 'hover:border-sky-400 hover:shadow-sky-500/10',
-    btnClass: 'bg-sky-50 text-sky-700 hover:bg-sky-600 hover:text-white',
-    tag: 'Complete 84-Product Catalog'
+    badgeClass: 'bg-sky-50 text-sky-800 border-sky-200/80',
+    iconClass: 'bg-gradient-to-br from-[#0b2e59] to-[#0369a1] text-white',
+    borderHover: 'hover:border-sky-400/80 hover:shadow-sky-900/10',
+    tag: 'Complete Export Catalog'
   },
   '3rd-degree-injectable': {
-    badge: 'Performance Injectables',
-    themeColor: 'amber',
-    badgeClass: 'bg-amber-50 text-amber-800 border-amber-200',
-    iconClass: 'bg-amber-100 text-amber-700',
-    borderHover: 'hover:border-amber-400 hover:shadow-amber-500/10',
-    btnClass: 'bg-amber-50 text-amber-800 hover:bg-amber-600 hover:text-white',
+    badge: 'Injectables',
+    badgeClass: 'bg-cyan-50 text-cyan-800 border-cyan-200/80',
+    iconClass: 'bg-gradient-to-br from-[#0e4a66] to-[#0891b2] text-white',
+    borderHover: 'hover:border-cyan-400/80 hover:shadow-cyan-900/10',
     tag: 'Precision Dosed Solutions'
   },
   'pharmaqo-labs-hgh-peptides': {
     badge: 'Research Peptides',
-    themeColor: 'purple',
-    badgeClass: 'bg-purple-50 text-purple-700 border-purple-200',
-    iconClass: 'bg-purple-100 text-purple-600',
-    borderHover: 'hover:border-purple-400 hover:shadow-purple-500/10',
-    btnClass: 'bg-purple-50 text-purple-700 hover:bg-purple-600 hover:text-white',
-    tag: 'Lyophilized Peptides & Somatropin'
+    badgeClass: 'bg-teal-50 text-teal-800 border-teal-200/80',
+    iconClass: 'bg-gradient-to-br from-[#0f5f68] to-[#14b8a6] text-white',
+    borderHover: 'hover:border-teal-400/80 hover:shadow-teal-900/10',
+    tag: 'Lyophilized Peptides & HGH'
   },
   'pharmaqo-labs-injectables': {
-    badge: 'Anabolic Vials',
-    themeColor: 'blue',
-    badgeClass: 'bg-blue-50 text-blue-700 border-blue-200',
-    iconClass: 'bg-blue-100 text-blue-600',
-    borderHover: 'hover:border-blue-400 hover:shadow-blue-500/10',
-    btnClass: 'bg-blue-50 text-blue-700 hover:bg-blue-600 hover:text-white',
-    tag: '10ml Concentrated Vials'
+    badge: 'Injectables',
+    badgeClass: 'bg-sky-50 text-sky-800 border-sky-200/80',
+    iconClass: 'bg-gradient-to-br from-[#0b2e59] to-[#0284c7] text-white',
+    borderHover: 'hover:border-sky-400/80 hover:shadow-sky-900/10',
+    tag: '10ml Multi-Dose Vials'
   },
   'infinity-pharma-injectables': {
     badge: 'Sterile Solutions',
-    themeColor: 'emerald',
-    badgeClass: 'bg-emerald-50 text-emerald-700 border-emerald-200',
-    iconClass: 'bg-emerald-100 text-emerald-600',
-    borderHover: 'hover:border-emerald-400 hover:shadow-emerald-500/10',
-    btnClass: 'bg-emerald-50 text-emerald-700 hover:bg-emerald-600 hover:text-white',
+    badgeClass: 'bg-emerald-50 text-emerald-800 border-emerald-200/80',
+    iconClass: 'bg-gradient-to-br from-[#0f5156] to-[#059669] text-white',
+    borderHover: 'hover:border-emerald-400/80 hover:shadow-emerald-900/10',
     tag: 'Sterile Multi-Dose Injections'
   },
   'evolve-biolabs-anabolics': {
-    badge: 'Full Anabolic Spectrum',
-    themeColor: 'indigo',
-    badgeClass: 'bg-indigo-50 text-indigo-700 border-indigo-200',
-    iconClass: 'bg-indigo-100 text-indigo-600',
-    borderHover: 'hover:border-indigo-400 hover:shadow-indigo-500/10',
-    btnClass: 'bg-indigo-50 text-indigo-700 hover:bg-indigo-600 hover:text-white',
+    badge: 'Full Spectrum',
+    badgeClass: 'bg-blue-50 text-blue-800 border-blue-200/80',
+    iconClass: 'bg-gradient-to-br from-[#0b2e59] to-[#1d4ed8] text-white',
+    borderHover: 'hover:border-blue-400/80 hover:shadow-blue-900/10',
     tag: '54 Formulations Catalog'
   },
   'wholesale-peptides-china': {
-    badge: 'Janoshik Verified Factory Direct',
-    themeColor: 'cyan',
-    badgeClass: 'bg-cyan-50 text-cyan-800 border-cyan-200',
-    iconClass: 'bg-cyan-100 text-cyan-700',
-    borderHover: 'hover:border-cyan-400 hover:shadow-cyan-500/10',
-    btnClass: 'bg-cyan-50 text-cyan-800 hover:bg-cyan-600 hover:text-white',
-    tag: '108 Wholesale Peptides Kit Catalog'
+    badge: 'Janoshik Verified',
+    badgeClass: 'bg-emerald-50 text-emerald-800 border-emerald-200/80',
+    iconClass: 'bg-gradient-to-br from-[#065f46] to-[#0d9488] text-white',
+    borderHover: 'hover:border-emerald-400/80 hover:shadow-emerald-900/10',
+    tag: 'Factory Direct 10-Vial Kits'
   },
   'alpha-pharma': {
-    badge: 'Injectable & Oral Range',
-    themeColor: 'blue',
-    badgeClass: 'bg-blue-50 text-blue-800 border-blue-200',
-    iconClass: 'bg-blue-100 text-blue-700',
-    borderHover: 'hover:border-blue-400 hover:shadow-blue-500/10',
-    btnClass: 'bg-blue-50 text-blue-800 hover:bg-blue-600 hover:text-white',
-    tag: '24 Formulations Catalog'
+    badge: 'Injectable & Oral',
+    badgeClass: 'bg-sky-50 text-sky-800 border-sky-200/80',
+    iconClass: 'bg-gradient-to-br from-[#0b2e59] to-[#0891b2] text-white',
+    borderHover: 'hover:border-sky-400/80 hover:shadow-sky-900/10',
+    tag: 'Batch Verified Export Range'
   }
 };
 
@@ -105,7 +85,8 @@ const defaultIconMap = {
   Dna,
   Dumbbell,
   Zap,
-  Layers
+  Layers,
+  ShieldCheck
 };
 
 export default function FeaturedBrandsGrid({ 
@@ -115,7 +96,9 @@ export default function FeaturedBrandsGrid({
   onSelectProduct,
   selectedCategory 
 }) {
-  const featuredCats = categories.filter(c => c.featured || brandConfigs[c.slug]).slice(0, 8);
+  const [showAllBrands, setShowAllBrands] = useState(false);
+  const allFeaturedCats = categories.filter(c => c.featured || brandConfigs[c.slug]);
+  const featuredCats = showAllBrands ? allFeaturedCats : allFeaturedCats.slice(0, 8);
 
   return (
     <section className="py-12 bg-slate-100/70 border-b border-slate-200">
@@ -215,7 +198,7 @@ export default function FeaturedBrandsGrid({
                         className="bg-white rounded-lg p-1.5 border border-slate-200/70 hover:border-brand-blue flex flex-col items-center justify-between transition-all group/prod hover:shadow-xs"
                         title={prod.name}
                       >
-                        <div className="w-full h-16 sm:h-18 flex items-center justify-center overflow-hidden">
+                        <div className="w-full h-20 flex items-center justify-center overflow-hidden">
                           <img
                             src={prod.image}
                             alt={prod.name}
@@ -237,7 +220,7 @@ export default function FeaturedBrandsGrid({
                     {isSelected ? 'Viewing Catalog' : 'Browse Catalog'}
                   </span>
                   <div className={`w-6 h-6 rounded-full flex items-center justify-center transition-transform group-hover:translate-x-1 ${
-                    isSelected ? 'bg-brand-blue text-white' : 'bg-slate-100 text-slate-500 group-hover:bg-brand-blue group-hover:text-white'
+                    isSelected ? 'bg-gradient-to-r from-[#0b2e59] to-[#0284c7] text-white' : 'bg-slate-100 text-slate-500 group-hover:bg-[#0b2e59] group-hover:text-white'
                   }`}>
                     <ArrowRight className="w-3.5 h-3.5" />
                   </div>
@@ -247,6 +230,24 @@ export default function FeaturedBrandsGrid({
             );
           })}
         </div>
+
+        {/* Toggle for remaining featured brands */}
+        {allFeaturedCats.length > 8 && (
+          <div className="flex justify-center pt-1">
+            <button
+              type="button"
+              onClick={() => setShowAllBrands((prev) => !prev)}
+              className="inline-flex items-center gap-2 text-xs font-bold text-[#0b2e59] bg-white hover:bg-sky-50 border border-slate-200 hover:border-sky-300 px-5 py-2.5 rounded-full shadow-xs transition-all"
+            >
+              <span>
+                {showAllBrands
+                  ? 'Show Top 8 Brands'
+                  : `Show All ${allFeaturedCats.length} Featured Brands`}
+              </span>
+              <ChevronDown className={`w-4 h-4 transition-transform ${showAllBrands ? 'rotate-180' : ''}`} />
+            </button>
+          </div>
+        )}
 
       </div>
     </section>
