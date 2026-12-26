@@ -47,6 +47,13 @@ const brandConfigs = {
     borderHover: 'hover:border-sky-400/80 hover:shadow-sky-900/10',
     tag: '10ml Multi-Dose Vials'
   },
+  'pharmaqo-labs-orals': {
+    badge: 'Oral Tablets',
+    badgeClass: 'bg-teal-50 text-teal-800 border-teal-200/80',
+    iconClass: 'bg-gradient-to-br from-[#0b2e59] to-[#0d9488] text-white',
+    borderHover: 'hover:border-teal-400/80 hover:shadow-teal-900/10',
+    tag: 'Sealed Oral Formulations'
+  },
   'infinity-pharma-injectables': {
     badge: 'Sterile Solutions',
     badgeClass: 'bg-emerald-50 text-emerald-800 border-emerald-200/80',

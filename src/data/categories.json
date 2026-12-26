@@ -66,6 +66,15 @@
     "featured": true
   },
   {
+    "id": "pharmaqo-labs-orals",
+    "name": "PHARMAQO Labs - Orals",
+    "slug": "pharmaqo-labs-orals",
+    "count": 26,
+    "icon": "Pill",
+    "featured": true,
+    "description": "PHARMAQO Labs complete oral tablet formulations including cutting, bulking, PCT, and men’s health products"
+  },
+  {
     "id": "infinity-pharma-injectables",
     "name": "Infinity Pharma - Injectables",
     "slug": "infinity-pharma-injectables",
