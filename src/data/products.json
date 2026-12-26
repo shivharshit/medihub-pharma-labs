@@ -24195,5 +24195,732 @@
       "Reconstitution Agent": "Bacteriostatic Water (0.9% Benzyl Alcohol)",
       "Minimum Order Quantity (MOQ)": "1 Box (10 Vials)"
     }
+  },
+  {
+    "id": "ap-01-testorapid",
+    "name": "Testorapid",
+    "genericName": "Testosterone Propionate",
+    "brand": "Alpha Pharma",
+    "category": "Alpha Pharma",
+    "categorySlug": "alpha-pharma",
+    "form": "Injection",
+    "countryOfOrigin": "Alpha Pharma",
+    "certifications": [
+      "WHO-GMP Standards",
+      "COA Available on Request",
+      "Batch Verified Export Supply"
+    ],
+    "coldChain": false,
+    "prescriptionRequired": true,
+    "isPopular": true,
+    "image": "/products/alpha-pharma/01-testorapid/testorapid_big.jpg",
+    "images": [
+      "/products/alpha-pharma/01-testorapid/testorapid_big.jpg",
+      "/products/alpha-pharma/01-testorapid/testorapid_new_big.jpg"
+    ],
+    "imageFolder": "public/products/alpha-pharma/01-testorapid",
+    "description": "Alpha Pharma Testorapid is a fast-acting injectable ester formulation supplied for international pharmaceutical export.",
+    "specifications": {
+      "Brand": "Alpha Pharma",
+      "Form": "Injection",
+      "Composition": "Testosterone Propionate",
+      "Catalog No.": "01"
+    }
+  },
+  {
+    "id": "ap-02-testobolin",
+    "name": "Testobolin",
+    "genericName": "Testosterone Enanthate",
+    "brand": "Alpha Pharma",
+    "category": "Alpha Pharma",
+    "categorySlug": "alpha-pharma",
+    "form": "Injection",
+    "countryOfOrigin": "Alpha Pharma",
+    "certifications": [
+      "WHO-GMP Standards",
+      "COA Available on Request",
+      "Batch Verified Export Supply"
+    ],
+    "coldChain": false,
+    "prescriptionRequired": true,
+    "isPopular": true,
+    "image": "/products/alpha-pharma/02-testobolin/testobolin_big.jpg",
+    "images": [
+      "/products/alpha-pharma/02-testobolin/testobolin_big.jpg",
+      "/products/alpha-pharma/02-testobolin/testobolin_new.jpg"
+    ],
+    "imageFolder": "public/products/alpha-pharma/02-testobolin",
+    "description": "Alpha Pharma Testobolin is a long-acting injectable formulation supplied for global B2B export with batch documentation.",
+    "specifications": {
+      "Brand": "Alpha Pharma",
+      "Form": "Injection",
+      "Composition": "Testosterone Enanthate",
+      "Catalog No.": "02"
+    }
+  },
+  {
+    "id": "ap-03-induject",
+    "name": "Induject",
+    "genericName": "Testosterone Ester Blend",
+    "brand": "Alpha Pharma",
+    "category": "Alpha Pharma",
+    "categorySlug": "alpha-pharma",
+    "form": "Injection",
+    "countryOfOrigin": "Alpha Pharma",
+    "certifications": [
+      "WHO-GMP Standards",
+      "COA Available on Request",
+      "Batch Verified Export Supply"
+    ],
+    "coldChain": false,
+    "prescriptionRequired": true,
+    "isPopular": true,
+    "image": "/products/alpha-pharma/03-induject/Induject_250_big.jpg",
+    "images": [
+      "/products/alpha-pharma/03-induject/Induject_250_big.jpg",
+      "/products/alpha-pharma/03-induject/induject-big.jpg"
+    ],
+    "imageFolder": "public/products/alpha-pharma/03-induject",
+    "description": "Alpha Pharma Induject is a multi-ester injectable testosterone formulation manufactured to export quality standards.",
+    "specifications": {
+      "Brand": "Alpha Pharma",
+      "Form": "Injection",
+      "Composition": "Testosterone Ester Blend",
+      "Catalog No.": "03"
+    }
+  },
+  {
+    "id": "ap-04-nandroolin",
+    "name": "Nandroolin",
+    "genericName": "Nandrolone Decanoate",
+    "brand": "Alpha Pharma",
+    "category": "Alpha Pharma",
+    "categorySlug": "alpha-pharma",
+    "form": "Injection",
+    "countryOfOrigin": "Alpha Pharma",
+    "certifications": [
+      "WHO-GMP Standards",
+      "COA Available on Request",
+      "Batch Verified Export Supply"
+    ],
+    "coldChain": false,
+    "prescriptionRequired": true,
+    "isPopular": false,
+    "image": "/products/alpha-pharma/04-nandroolin/nandrobolin_new.jpg",
+    "images": [
+      "/products/alpha-pharma/04-nandroolin/nandrobolin_new.jpg",
+      "/products/alpha-pharma/04-nandroolin/nandrobolin250_big.jpg"
+    ],
+    "imageFolder": "public/products/alpha-pharma/04-nandroolin",
+    "description": "Alpha Pharma Nandroolin is an injectable nandrolone formulation supplied in sterile export packaging.",
+    "specifications": {
+      "Brand": "Alpha Pharma",
+      "Form": "Injection",
+      "Composition": "Nandrolone Decanoate",
+      "Catalog No.": "04"
+    }
+  },
+  {
+    "id": "ap-05-boldebolin",
+    "name": "Boldebolin",
+    "genericName": "Boldenone Undecylenate",
+    "brand": "Alpha Pharma",
+    "category": "Alpha Pharma",
+    "categorySlug": "alpha-pharma",
+    "form": "Injection",
+    "countryOfOrigin": "Alpha Pharma",
+    "certifications": [
+      "WHO-GMP Standards",
+      "COA Available on Request",
+      "Batch Verified Export Supply"
+    ],
+    "coldChain": false,
+    "prescriptionRequired": true,
+    "isPopular": false,
+    "image": "/products/alpha-pharma/05-boldebolin/boldebolin_new_big.jpg",
+    "images": [
+      "/products/alpha-pharma/05-boldebolin/boldebolin_new_big.jpg",
+      "/products/alpha-pharma/05-boldebolin/boldebolin_vial_big.jpg"
+    ],
+    "imageFolder": "public/products/alpha-pharma/05-boldebolin",
+    "description": "Alpha Pharma Boldebolin is a sterile injectable formulation supplied for international wholesale distribution.",
+    "specifications": {
+      "Brand": "Alpha Pharma",
+      "Form": "Injection",
+      "Composition": "Boldenone Undecylenate",
+      "Catalog No.": "05"
+    }
+  },
+  {
+    "id": "ap-06-nandrorapid",
+    "name": "Nandrorapid",
+    "genericName": "Nandrolone Phenylpropionate",
+    "brand": "Alpha Pharma",
+    "category": "Alpha Pharma",
+    "categorySlug": "alpha-pharma",
+    "form": "Injection",
+    "countryOfOrigin": "Alpha Pharma",
+    "certifications": [
+      "WHO-GMP Standards",
+      "COA Available on Request",
+      "Batch Verified Export Supply"
+    ],
+    "coldChain": false,
+    "prescriptionRequired": true,
+    "isPopular": false,
+    "image": "/products/alpha-pharma/06-nandrorapid/NandroRapid_amps.jpg",
+    "images": [
+      "/products/alpha-pharma/06-nandrorapid/NandroRapid_amps.jpg"
+    ],
+    "imageFolder": "public/products/alpha-pharma/06-nandrorapid",
+    "description": "Alpha Pharma Nandrorapid is a short-ester injectable nandrolone formulation prepared for global export.",
+    "specifications": {
+      "Brand": "Alpha Pharma",
+      "Form": "Injection",
+      "Composition": "Nandrolone Phenylpropionate",
+      "Catalog No.": "06"
+    }
+  },
+  {
+    "id": "ap-07-parabolin",
+    "name": "Parabolin",
+    "genericName": "Trenbolone Hexahydrobenzylcarbonate",
+    "brand": "Alpha Pharma",
+    "category": "Alpha Pharma",
+    "categorySlug": "alpha-pharma",
+    "form": "Injection",
+    "countryOfOrigin": "Alpha Pharma",
+    "certifications": [
+      "WHO-GMP Standards",
+      "COA Available on Request",
+      "Batch Verified Export Supply"
+    ],
+    "coldChain": false,
+    "prescriptionRequired": true,
+    "isPopular": true,
+    "image": "/products/alpha-pharma/07-parabolin/parabolin_big.jpg",
+    "images": [
+      "/products/alpha-pharma/07-parabolin/parabolin_big.jpg"
+    ],
+    "imageFolder": "public/products/alpha-pharma/07-parabolin",
+    "description": "Alpha Pharma Parabolin is a sterile injectable formulation available for bulk international export inquiries.",
+    "specifications": {
+      "Brand": "Alpha Pharma",
+      "Form": "Injection",
+      "Composition": "Trenbolone Hexahydrobenzylcarbonate",
+      "Catalog No.": "07"
+    }
+  },
+  {
+    "id": "ap-08-trenbolin",
+    "name": "Trenbolin",
+    "genericName": "Trenbolone Enanthate",
+    "brand": "Alpha Pharma",
+    "category": "Alpha Pharma",
+    "categorySlug": "alpha-pharma",
+    "form": "Injection",
+    "countryOfOrigin": "Alpha Pharma",
+    "certifications": [
+      "WHO-GMP Standards",
+      "COA Available on Request",
+      "Batch Verified Export Supply"
+    ],
+    "coldChain": false,
+    "prescriptionRequired": true,
+    "isPopular": false,
+    "image": "/products/alpha-pharma/08-trenbolin/Trenbolin%2010%20ml_big.jpg",
+    "images": [
+      "/products/alpha-pharma/08-trenbolin/Trenbolin%2010%20ml_big.jpg",
+      "/products/alpha-pharma/08-trenbolin/trenbolin_new_big.jpg"
+    ],
+    "imageFolder": "public/products/alpha-pharma/08-trenbolin",
+    "description": "Alpha Pharma Trenbolin is a long-acting injectable formulation supplied for worldwide B2B distribution.",
+    "specifications": {
+      "Brand": "Alpha Pharma",
+      "Form": "Injection",
+      "Composition": "Trenbolone Enanthate",
+      "Catalog No.": "08"
+    }
+  },
+  {
+    "id": "ap-09-trenrapid",
+    "name": "Trenrapid",
+    "genericName": "Trenbolone Acetate",
+    "brand": "Alpha Pharma",
+    "category": "Alpha Pharma",
+    "categorySlug": "alpha-pharma",
+    "form": "Injection",
+    "countryOfOrigin": "Alpha Pharma",
+    "certifications": [
+      "WHO-GMP Standards",
+      "COA Available on Request",
+      "Batch Verified Export Supply"
+    ],
+    "coldChain": false,
+    "prescriptionRequired": true,
+    "isPopular": false,
+    "image": "/products/alpha-pharma/09-trenrapid/TrenaRapid_big.jpg",
+    "images": [
+      "/products/alpha-pharma/09-trenrapid/TrenaRapid_big.jpg"
+    ],
+    "imageFolder": "public/products/alpha-pharma/09-trenrapid",
+    "description": "Alpha Pharma Trenrapid is a fast-acting injectable formulation manufactured under strict export quality controls.",
+    "specifications": {
+      "Brand": "Alpha Pharma",
+      "Form": "Injection",
+      "Composition": "Trenbolone Acetate",
+      "Catalog No.": "09"
+    }
+  },
+  {
+    "id": "ap-10-rexogin",
+    "name": "Rexogin",
+    "genericName": "Stanozolol (Injectable)",
+    "brand": "Alpha Pharma",
+    "category": "Alpha Pharma",
+    "categorySlug": "alpha-pharma",
+    "form": "Injection",
+    "countryOfOrigin": "Alpha Pharma",
+    "certifications": [
+      "WHO-GMP Standards",
+      "COA Available on Request",
+      "Batch Verified Export Supply"
+    ],
+    "coldChain": false,
+    "prescriptionRequired": true,
+    "isPopular": true,
+    "image": "/products/alpha-pharma/10-rexogin/Rexogin_Vials_big.jpg",
+    "images": [
+      "/products/alpha-pharma/10-rexogin/Rexogin_Vials_big.jpg",
+      "/products/alpha-pharma/10-rexogin/rexogin-big.jpg"
+    ],
+    "imageFolder": "public/products/alpha-pharma/10-rexogin",
+    "description": "Alpha Pharma Rexogin is a sterile injectable stanozolol formulation supplied for international export.",
+    "specifications": {
+      "Brand": "Alpha Pharma",
+      "Form": "Injection",
+      "Composition": "Stanozolol (Injectable)",
+      "Catalog No.": "10"
+    }
+  },
+  {
+    "id": "ap-11-rexobol",
+    "name": "Rexobol",
+    "genericName": "Stanozolol",
+    "brand": "Alpha Pharma",
+    "category": "Alpha Pharma",
+    "categorySlug": "alpha-pharma",
+    "form": "Tablets",
+    "countryOfOrigin": "Alpha Pharma",
+    "certifications": [
+      "WHO-GMP Standards",
+      "COA Available on Request",
+      "Batch Verified Export Supply"
+    ],
+    "coldChain": false,
+    "prescriptionRequired": true,
+    "isPopular": true,
+    "image": "/products/alpha-pharma/11-rexobol/Rexobol50-big.jpg",
+    "images": [
+      "/products/alpha-pharma/11-rexobol/Rexobol50-big.jpg"
+    ],
+    "imageFolder": "public/products/alpha-pharma/11-rexobol",
+    "description": "Alpha Pharma Rexobol is an oral tablet formulation supplied in sealed export packaging.",
+    "specifications": {
+      "Brand": "Alpha Pharma",
+      "Form": "Tablets",
+      "Composition": "Stanozolol",
+      "Catalog No.": "11"
+    }
+  },
+  {
+    "id": "ap-12-alphabol",
+    "name": "Alphabol (Variant 1)",
+    "genericName": "Methandienone",
+    "brand": "Alpha Pharma",
+    "category": "Alpha Pharma",
+    "categorySlug": "alpha-pharma",
+    "form": "Tablets",
+    "countryOfOrigin": "Alpha Pharma",
+    "certifications": [
+      "WHO-GMP Standards",
+      "COA Available on Request",
+      "Batch Verified Export Supply"
+    ],
+    "coldChain": false,
+    "prescriptionRequired": true,
+    "isPopular": true,
+    "image": "/products/alpha-pharma/12-alphabol/alphabol_big.jpg",
+    "images": [
+      "/products/alpha-pharma/12-alphabol/alphabol_big.jpg"
+    ],
+    "imageFolder": "public/products/alpha-pharma/12-alphabol",
+    "description": "Alpha Pharma Alphabol (listed entry #12) is an oral tablet formulation available for international wholesale inquiry.",
+    "specifications": {
+      "Brand": "Alpha Pharma",
+      "Form": "Tablets",
+      "Composition": "Methandienone",
+      "Catalog No.": "12"
+    }
+  },
+  {
+    "id": "ap-13-alphabol-2",
+    "name": "Alphabol (Variant 2)",
+    "genericName": "Methandienone",
+    "brand": "Alpha Pharma",
+    "category": "Alpha Pharma",
+    "categorySlug": "alpha-pharma",
+    "form": "Tablets",
+    "countryOfOrigin": "Alpha Pharma",
+    "certifications": [
+      "WHO-GMP Standards",
+      "COA Available on Request",
+      "Batch Verified Export Supply"
+    ],
+    "coldChain": false,
+    "prescriptionRequired": true,
+    "isPopular": false,
+    "image": "/products/alpha-pharma/13-alphabol-2/Alphabol-CR.jpg",
+    "images": [
+      "/products/alpha-pharma/13-alphabol-2/Alphabol-CR.jpg"
+    ],
+    "imageFolder": "public/products/alpha-pharma/13-alphabol-2",
+    "description": "Alpha Pharma Alphabol (listed entry #13) is an oral tablet formulation available for international wholesale inquiry.",
+    "specifications": {
+      "Brand": "Alpha Pharma",
+      "Form": "Tablets",
+      "Composition": "Methandienone",
+      "Catalog No.": "13"
+    }
+  },
+  {
+    "id": "ap-14-turinabol",
+    "name": "Turinabol",
+    "genericName": "Chlorodehydromethyltestosterone",
+    "brand": "Alpha Pharma",
+    "category": "Alpha Pharma",
+    "categorySlug": "alpha-pharma",
+    "form": "Tablets",
+    "countryOfOrigin": "Alpha Pharma",
+    "certifications": [
+      "WHO-GMP Standards",
+      "COA Available on Request",
+      "Batch Verified Export Supply"
+    ],
+    "coldChain": false,
+    "prescriptionRequired": true,
+    "isPopular": true,
+    "image": "/products/alpha-pharma/14-turinabol/rsz_turinabol_tabs.jpg",
+    "images": [
+      "/products/alpha-pharma/14-turinabol/rsz_turinabol_tabs.jpg"
+    ],
+    "imageFolder": "public/products/alpha-pharma/14-turinabol",
+    "description": "Alpha Pharma Turinabol is an oral tablet formulation supplied for global B2B export.",
+    "specifications": {
+      "Brand": "Alpha Pharma",
+      "Form": "Tablets",
+      "Composition": "Chlorodehydromethyltestosterone",
+      "Catalog No.": "14"
+    }
+  },
+  {
+    "id": "ap-15-testo-tabs",
+    "name": "Testo Tabs",
+    "genericName": "Testosterone (Oral)",
+    "brand": "Alpha Pharma",
+    "category": "Alpha Pharma",
+    "categorySlug": "alpha-pharma",
+    "form": "Tablets",
+    "countryOfOrigin": "Alpha Pharma",
+    "certifications": [
+      "WHO-GMP Standards",
+      "COA Available on Request",
+      "Batch Verified Export Supply"
+    ],
+    "coldChain": false,
+    "prescriptionRequired": true,
+    "isPopular": false,
+    "image": "/products/alpha-pharma/15-testo-tabs/Testo-Tabs.jpg",
+    "images": [
+      "/products/alpha-pharma/15-testo-tabs/Testo-Tabs.jpg"
+    ],
+    "imageFolder": "public/products/alpha-pharma/15-testo-tabs",
+    "description": "Alpha Pharma Testo Tabs is an oral tablet formulation available for international export orders.",
+    "specifications": {
+      "Brand": "Alpha Pharma",
+      "Form": "Tablets",
+      "Composition": "Testosterone (Oral)",
+      "Catalog No.": "15"
+    }
+  },
+  {
+    "id": "ap-16-mastebolin",
+    "name": "Mastebolin",
+    "genericName": "Drostanolone Propionate",
+    "brand": "Alpha Pharma",
+    "category": "Alpha Pharma",
+    "categorySlug": "alpha-pharma",
+    "form": "Injection",
+    "countryOfOrigin": "Alpha Pharma",
+    "certifications": [
+      "WHO-GMP Standards",
+      "COA Available on Request",
+      "Batch Verified Export Supply"
+    ],
+    "coldChain": false,
+    "prescriptionRequired": true,
+    "isPopular": false,
+    "image": "/products/alpha-pharma/16-mastebolin/mastebolin_big.jpeg",
+    "images": [
+      "/products/alpha-pharma/16-mastebolin/mastebolin_big.jpeg"
+    ],
+    "imageFolder": "public/products/alpha-pharma/16-mastebolin",
+    "description": "Alpha Pharma Mastebolin is a sterile injectable formulation supplied for worldwide pharmaceutical export.",
+    "specifications": {
+      "Brand": "Alpha Pharma",
+      "Form": "Injection",
+      "Composition": "Drostanolone Propionate",
+      "Catalog No.": "16"
+    }
+  },
+  {
+    "id": "ap-17-oxanbol",
+    "name": "Oxanbol",
+    "genericName": "Oxandrolone",
+    "brand": "Alpha Pharma",
+    "category": "Alpha Pharma",
+    "categorySlug": "alpha-pharma",
+    "form": "Tablets",
+    "countryOfOrigin": "Alpha Pharma",
+    "certifications": [
+      "WHO-GMP Standards",
+      "COA Available on Request",
+      "Batch Verified Export Supply"
+    ],
+    "coldChain": false,
+    "prescriptionRequired": true,
+    "isPopular": true,
+    "image": "/products/alpha-pharma/17-oxanbol/Oxanabol.jpg",
+    "images": [
+      "/products/alpha-pharma/17-oxanbol/Oxanabol.jpg"
+    ],
+    "imageFolder": "public/products/alpha-pharma/17-oxanbol",
+    "description": "Alpha Pharma Oxanbol is an oral tablet formulation supplied in blister-sealed export packaging.",
+    "specifications": {
+      "Brand": "Alpha Pharma",
+      "Form": "Tablets",
+      "Composition": "Oxandrolone",
+      "Catalog No.": "17"
+    }
+  },
+  {
+    "id": "ap-18-thyro-3",
+    "name": "Thyro 3",
+    "genericName": "Liothyronine Sodium (T3)",
+    "brand": "Alpha Pharma",
+    "category": "Alpha Pharma",
+    "categorySlug": "alpha-pharma",
+    "form": "Tablets",
+    "countryOfOrigin": "Alpha Pharma",
+    "certifications": [
+      "WHO-GMP Standards",
+      "COA Available on Request",
+      "Batch Verified Export Supply"
+    ],
+    "coldChain": false,
+    "prescriptionRequired": true,
+    "isPopular": false,
+    "image": "/products/alpha-pharma/18-thyro-3/thyro3_big.jpg",
+    "images": [
+      "/products/alpha-pharma/18-thyro-3/thyro3_big.jpg"
+    ],
+    "imageFolder": "public/products/alpha-pharma/18-thyro-3",
+    "description": "Alpha Pharma Thyro 3 is an oral tablet formulation supplied for global B2B export.",
+    "specifications": {
+      "Brand": "Alpha Pharma",
+      "Form": "Tablets",
+      "Composition": "Liothyronine Sodium (T3)",
+      "Catalog No.": "18"
+    }
+  },
+  {
+    "id": "ap-19-redux",
+    "name": "Redux",
+    "genericName": "Redux Formulation",
+    "brand": "Alpha Pharma",
+    "category": "Alpha Pharma",
+    "categorySlug": "alpha-pharma",
+    "form": "Tablets / Capsules",
+    "countryOfOrigin": "Alpha Pharma",
+    "certifications": [
+      "WHO-GMP Standards",
+      "COA Available on Request",
+      "Batch Verified Export Supply"
+    ],
+    "coldChain": false,
+    "prescriptionRequired": true,
+    "isPopular": false,
+    "image": "/products/alpha-pharma/19-redux/Redux_big.jpg",
+    "images": [
+      "/products/alpha-pharma/19-redux/Redux_big.jpg"
+    ],
+    "imageFolder": "public/products/alpha-pharma/19-redux",
+    "description": "Alpha Pharma Redux is an oral formulation available for international wholesale inquiry.",
+    "specifications": {
+      "Brand": "Alpha Pharma",
+      "Form": "Tablets / Capsules",
+      "Composition": "Redux Formulation",
+      "Catalog No.": "19"
+    }
+  },
+  {
+    "id": "ap-20-altamofen",
+    "name": "Altamofen",
+    "genericName": "Tamoxifen Citrate",
+    "brand": "Alpha Pharma",
+    "category": "Alpha Pharma",
+    "categorySlug": "alpha-pharma",
+    "form": "Tablets",
+    "countryOfOrigin": "Alpha Pharma",
+    "certifications": [
+      "WHO-GMP Standards",
+      "COA Available on Request",
+      "Batch Verified Export Supply"
+    ],
+    "coldChain": false,
+    "prescriptionRequired": true,
+    "isPopular": false,
+    "image": "/products/alpha-pharma/20-altamofen/Altamofen-big.jpg",
+    "images": [
+      "/products/alpha-pharma/20-altamofen/Altamofen-big.jpg"
+    ],
+    "imageFolder": "public/products/alpha-pharma/20-altamofen",
+    "description": "Alpha Pharma Altamofen is an oral tablet formulation supplied in sealed export packaging.",
+    "specifications": {
+      "Brand": "Alpha Pharma",
+      "Form": "Tablets",
+      "Composition": "Tamoxifen Citrate",
+      "Catalog No.": "20"
+    }
+  },
+  {
+    "id": "ap-21-promifen",
+    "name": "Promifen",
+    "genericName": "Clomiphene Citrate",
+    "brand": "Alpha Pharma",
+    "category": "Alpha Pharma",
+    "categorySlug": "alpha-pharma",
+    "form": "Tablets",
+    "countryOfOrigin": "Alpha Pharma",
+    "certifications": [
+      "WHO-GMP Standards",
+      "COA Available on Request",
+      "Batch Verified Export Supply"
+    ],
+    "coldChain": false,
+    "prescriptionRequired": true,
+    "isPopular": false,
+    "image": "/products/alpha-pharma/21-promifen/Promifen_big.jpg",
+    "images": [
+      "/products/alpha-pharma/21-promifen/Promifen_big.jpg"
+    ],
+    "imageFolder": "public/products/alpha-pharma/21-promifen",
+    "description": "Alpha Pharma Promifen is an oral tablet formulation available for global export distribution.",
+    "specifications": {
+      "Brand": "Alpha Pharma",
+      "Form": "Tablets",
+      "Composition": "Clomiphene Citrate",
+      "Catalog No.": "21"
+    }
+  },
+  {
+    "id": "ap-22-anazole",
+    "name": "Anazole",
+    "genericName": "Anastrozole",
+    "brand": "Alpha Pharma",
+    "category": "Alpha Pharma",
+    "categorySlug": "alpha-pharma",
+    "form": "Tablets",
+    "countryOfOrigin": "Alpha Pharma",
+    "certifications": [
+      "WHO-GMP Standards",
+      "COA Available on Request",
+      "Batch Verified Export Supply"
+    ],
+    "coldChain": false,
+    "prescriptionRequired": true,
+    "isPopular": false,
+    "image": "/products/alpha-pharma/22-anazole/anazole-big.jpg",
+    "images": [
+      "/products/alpha-pharma/22-anazole/anazole-big.jpg"
+    ],
+    "imageFolder": "public/products/alpha-pharma/22-anazole",
+    "description": "Alpha Pharma Anazole is an oral tablet formulation supplied for international pharmaceutical export.",
+    "specifications": {
+      "Brand": "Alpha Pharma",
+      "Form": "Tablets",
+      "Composition": "Anastrozole",
+      "Catalog No.": "22"
+    }
+  },
+  {
+    "id": "ap-23-astralean",
+    "name": "Astralean (Variant 1)",
+    "genericName": "Clenbuterol Hydrochloride",
+    "brand": "Alpha Pharma",
+    "category": "Alpha Pharma",
+    "categorySlug": "alpha-pharma",
+    "form": "Tablets",
+    "countryOfOrigin": "Alpha Pharma",
+    "certifications": [
+      "WHO-GMP Standards",
+      "COA Available on Request",
+      "Batch Verified Export Supply"
+    ],
+    "coldChain": false,
+    "prescriptionRequired": true,
+    "isPopular": false,
+    "image": "/products/alpha-pharma/23-astralean/Astralean-big.jpg",
+    "images": [
+      "/products/alpha-pharma/23-astralean/Astralean-big.jpg"
+    ],
+    "imageFolder": "public/products/alpha-pharma/23-astralean",
+    "description": "Alpha Pharma Astralean (listed entry #23) is an oral tablet formulation available for international wholesale inquiry.",
+    "specifications": {
+      "Brand": "Alpha Pharma",
+      "Form": "Tablets",
+      "Composition": "Clenbuterol Hydrochloride",
+      "Catalog No.": "23"
+    }
+  },
+  {
+    "id": "ap-24-astralean-2",
+    "name": "Astralean (Variant 2)",
+    "genericName": "Clenbuterol Hydrochloride",
+    "brand": "Alpha Pharma",
+    "category": "Alpha Pharma",
+    "categorySlug": "alpha-pharma",
+    "form": "Tablets",
+    "countryOfOrigin": "Alpha Pharma",
+    "certifications": [
+      "WHO-GMP Standards",
+      "COA Available on Request",
+      "Batch Verified Export Supply"
+    ],
+    "coldChain": false,
+    "prescriptionRequired": true,
+    "isPopular": false,
+    "image": "/products/alpha-pharma/24-astralean-2/Astralean-big.jpg",
+    "images": [
+      "/products/alpha-pharma/24-astralean-2/Astralean-big.jpg"
+    ],
+    "imageFolder": "public/products/alpha-pharma/24-astralean-2",
+    "description": "Alpha Pharma Astralean (listed entry #24) is an oral tablet formulation available for international wholesale inquiry.",
+    "specifications": {
+      "Brand": "Alpha Pharma",
+      "Form": "Tablets",
+      "Composition": "Clenbuterol Hydrochloride",
+      "Catalog No.": "24"
+    }
   }
 ]

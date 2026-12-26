@@ -10,7 +10,8 @@ const pillThemes = {
   'pharmaqo-labs-hgh-peptides': 'bg-purple-600 hover:bg-purple-700 text-white border-purple-500 font-bold shadow-xs',
   'pharmaqo-labs-injectables': 'bg-blue-600 hover:bg-blue-700 text-white border-blue-500 font-bold shadow-xs',
   'infinity-pharma-injectables': 'bg-emerald-600 hover:bg-emerald-700 text-white border-emerald-500 font-bold shadow-xs',
-  'evolve-biolabs-anabolics': 'bg-indigo-600 hover:bg-indigo-700 text-white border-indigo-500 font-bold shadow-xs'
+  'evolve-biolabs-anabolics': 'bg-indigo-600 hover:bg-indigo-700 text-white border-indigo-500 font-bold shadow-xs',
+  'alpha-pharma': 'bg-cyan-700 hover:bg-cyan-800 text-white border-cyan-500 font-bold shadow-xs'
 };
 
 export default function Hero({ 

@@ -85,6 +85,15 @@ const brandConfigs = {
     borderHover: 'hover:border-cyan-400 hover:shadow-cyan-500/10',
     btnClass: 'bg-cyan-50 text-cyan-800 hover:bg-cyan-600 hover:text-white',
     tag: '108 Wholesale Peptides Kit Catalog'
+  },
+  'alpha-pharma': {
+    badge: 'Injectable & Oral Range',
+    themeColor: 'blue',
+    badgeClass: 'bg-blue-50 text-blue-800 border-blue-200',
+    iconClass: 'bg-blue-100 text-blue-700',
+    borderHover: 'hover:border-blue-400 hover:shadow-blue-500/10',
+    btnClass: 'bg-blue-50 text-blue-800 hover:bg-blue-600 hover:text-white',
+    tag: '24 Formulations Catalog'
   }
 };
 
