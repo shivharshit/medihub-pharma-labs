@@ -44,11 +44,11 @@ export default function DashboardOverview({ onNavigate }) {
         </div>
 
         {/* Official Brand Logo */}
-        <div className="relative z-10 bg-white/95 backdrop-blur-md p-3.5 rounded-2xl border border-slate-700 shadow-xl self-start md:self-center shrink-0">
+        <div className="relative z-10 bg-white/95 backdrop-blur-md px-4 py-2.5 rounded-2xl border border-slate-700 shadow-xl self-start md:self-center shrink-0">
           <img 
-            src="/logo.png" 
+            src="/logo.png?v=2" 
             alt="Medihub Pharma Labs Official Logo" 
-            className="h-12 w-auto object-contain" 
+            className="h-16 w-auto object-contain" 
           />
         </div>
       </div>

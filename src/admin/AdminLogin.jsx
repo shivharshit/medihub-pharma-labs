@@ -85,11 +85,11 @@ export default function AdminLogin({ onLoginSuccess }) {
       <div className="relative w-full max-w-md bg-slate-900 border border-slate-800 rounded-3xl shadow-2xl p-8 backdrop-blur-xl space-y-6">
         {/* Official Brand Logo & Header */}
         <div className="text-center space-y-3">
-          <div className="inline-block bg-white p-2.5 rounded-2xl shadow-xl border border-slate-700">
+          <div className="inline-block bg-white px-4 py-2.5 rounded-2xl shadow-xl border border-slate-700">
             <img 
-              src="/logo.png" 
+              src="/logo.png?v=2" 
               alt="Medihub Pharma Labs Official Logo" 
-              className="h-12 w-auto object-contain mx-auto" 
+              className="h-16 w-auto object-contain mx-auto" 
             />
           </div>
           <div>

@@ -56,7 +56,7 @@ export default function AboutSection() {
             <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-card space-y-6">
               
               <div className="flex items-center gap-4 pb-4 border-b border-slate-100">
-                <img src="/logo.png" alt="Medihub Pharma Labs" className="h-14 object-contain" />
+                <img src="/logo.png?v=2" alt="Medihub Pharma Labs" className="h-16 w-auto object-contain" />
                 <div>
                   <h3 className="font-bold text-slate-900 text-base">Medihub Pharma Labs</h3>
                   <p className="text-xs text-slate-500">International Export & Formulations Division</p>

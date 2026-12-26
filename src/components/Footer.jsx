@@ -27,8 +27,8 @@ export default function Footer({ categories, onSelectCategory }) {
           {/* Col 1 & 2: Brand & Credentials */}
           <div className="lg:col-span-2 space-y-4">
             <div className="flex items-center gap-3">
-              <div className="bg-white rounded-xl p-1.5 h-12 flex items-center justify-center shadow-md">
-                <img src="/logo.png" alt="Medihub Pharma Labs" className="h-full object-contain" />
+              <div className="bg-white rounded-xl px-3 py-1.5 h-16 flex items-center justify-center shadow-md">
+                <img src="/logo.png?v=2" alt="Medihub Pharma Labs" className="h-full w-auto object-contain" />
               </div>
             </div>
 

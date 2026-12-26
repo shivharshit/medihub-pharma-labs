@@ -80,15 +80,15 @@ export default function Header({
       </div>
 
       {/* Main Glass Navbar */}
-      <nav className="glass-nav border-b border-slate-200/80 px-4 py-3">
+      <nav className="glass-nav border-b border-slate-200/80 px-4 py-2">
         <div className="max-w-7xl mx-auto flex items-center justify-between gap-4">
           
           {/* Logo */}
           <a href="#" className="flex items-center gap-3 flex-shrink-0 group">
             <img 
-              src="/logo.png" 
+              src="/logo.png?v=2" 
               alt="Medihub Pharma Labs" 
-              className="h-11 sm:h-13 object-contain transition-transform group-hover:scale-105"
+              className="h-12 sm:h-14 w-auto object-contain transition-transform group-hover:scale-105"
             />
           </a>
 

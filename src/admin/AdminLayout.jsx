@@ -24,11 +24,11 @@ export default function AdminLayout({ activeTab, setActiveTab, onLogout, user, c
           {/* Brand header */}
           <div className="p-5 border-b border-slate-800">
             <div className="flex items-center gap-3">
-              <div className="bg-white p-1 rounded-xl shadow-md border border-slate-700 h-10 w-auto flex items-center justify-center shrink-0">
+              <div className="bg-white p-1 rounded-xl shadow-md border border-slate-700 h-10 w-10 flex items-center justify-center shrink-0">
                 <img 
-                  src="/logo.png" 
+                  src="/logo-icon.png?v=2" 
                   alt="Medihub Official Logo" 
-                  className="h-full w-auto object-contain" 
+                  className="h-full w-full object-contain" 
                 />
               </div>
               <div>
