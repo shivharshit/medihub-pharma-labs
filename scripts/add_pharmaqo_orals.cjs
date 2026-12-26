@@ -66,9 +66,7 @@ const otherProducts = products.filter(p => p.categorySlug !== 'pharmaqo-labs-ora
 const newProducts = scraped.map(item => {
   const m = meta[item.no] || {};
   const imgs = item.localImages || [];
-  const fullName = item.name.toLowerCase().includes('pharmaqo')
-    ? item.name
-    : `PHARMAQO Labs ${item.name}`;
+  const fullName = item.name.replace(/^PHARMAQO\s+Labs\s+/i, '').trim();
 
   const specs = {
     Brand: 'PHARMAQO Labs',

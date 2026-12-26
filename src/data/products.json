@@ -4109,7 +4109,7 @@
     "imageFolder": "public/products/3rd-degree/24-kong-700"
   },
   {
-    "name": "PHARMAQO Labs Retatrutide 10mg (Triple Agonist GIP/GLP-1/Glucagon)",
+    "name": "Retatrutide 10mg (Triple Agonist GIP/GLP-1/Glucagon)",
     "category": "PHARMAQO Labs - HGH & PEPTIDES",
     "categorySlug": "pharmaqo-labs-hgh-peptides",
     "dosage": "10mg",
@@ -4140,7 +4140,7 @@
     "imageFolder": "public/products/pharmaqo-hgh-peptides/01-retatrutide-10mg"
   },
   {
-    "name": "PHARMAQO Labs Qomatropin Somatropin HGH 100 IU Complete Kit",
+    "name": "Qomatropin Somatropin HGH 100 IU Complete Kit",
     "category": "PHARMAQO Labs - HGH & PEPTIDES",
     "categorySlug": "pharmaqo-labs-hgh-peptides",
     "dosage": "100 IU",
@@ -4171,7 +4171,7 @@
     "imageFolder": "public/products/pharmaqo-hgh-peptides/02-qomatropin-100iu"
   },
   {
-    "name": "PHARMAQO Labs IGF-DES (1-3) 1mg Lyophilized Peptide",
+    "name": "IGF-DES (1-3) 1mg Lyophilized Peptide",
     "category": "PHARMAQO Labs - HGH & PEPTIDES",
     "categorySlug": "pharmaqo-labs-hgh-peptides",
     "dosage": "1mg",
@@ -4202,7 +4202,7 @@
     "imageFolder": "public/products/pharmaqo-hgh-peptides/03-igf-des-1mg"
   },
   {
-    "name": "PHARMAQO Labs IGF-1 LR3 Long-Acting Insulin-Like Growth Factor 1mg",
+    "name": "IGF-1 LR3 Long-Acting Insulin-Like Growth Factor 1mg",
     "category": "PHARMAQO Labs - HGH & PEPTIDES",
     "categorySlug": "pharmaqo-labs-hgh-peptides",
     "dosage": "1mg",
@@ -4233,7 +4233,7 @@
     "imageFolder": "public/products/pharmaqo-hgh-peptides/04-igf-1-lr3-1mg"
   },
   {
-    "name": "PHARMAQO Labs Semaglutide 5mg Multi-Dose Prefilled Pen Device",
+    "name": "Semaglutide 5mg Multi-Dose Prefilled Pen Device",
     "category": "PHARMAQO Labs - HGH & PEPTIDES",
     "categorySlug": "pharmaqo-labs-hgh-peptides",
     "dosage": "5mg",
@@ -4264,7 +4264,7 @@
     "imageFolder": "public/products/pharmaqo-hgh-peptides/05-semaglutide-5mg-pen"
   },
   {
-    "name": "PHARMAQO Labs BPC-157 Body Protection Compound Healing Peptide",
+    "name": "BPC-157 Body Protection Compound Healing Peptide",
     "category": "PHARMAQO Labs - HGH & PEPTIDES",
     "categorySlug": "pharmaqo-labs-hgh-peptides",
     "dosage": "5mg",
@@ -4295,7 +4295,7 @@
     "imageFolder": "public/products/pharmaqo-hgh-peptides/06-bpc-157-5mg"
   },
   {
-    "name": "PHARMAQO Labs Qomatropin HGH Cartridge 12mg (36 IU) for Pen Device",
+    "name": "Qomatropin HGH Cartridge 12mg (36 IU) for Pen Device",
     "category": "PHARMAQO Labs - HGH & PEPTIDES",
     "categorySlug": "pharmaqo-labs-hgh-peptides",
     "dosage": "12mg (36 IU)",
@@ -4326,7 +4326,7 @@
     "imageFolder": "public/products/pharmaqo-hgh-peptides/07-qomatropin-cartridge-36iu"
   },
   {
-    "name": "PHARMAQO Labs MGF (Mechano Growth Factor) 2mg Peptide",
+    "name": "MGF (Mechano Growth Factor) 2mg Peptide",
     "category": "PHARMAQO Labs - HGH & PEPTIDES",
     "categorySlug": "pharmaqo-labs-hgh-peptides",
     "dosage": "2mg",
@@ -4357,7 +4357,7 @@
     "imageFolder": "public/products/pharmaqo-hgh-peptides/08-mgf-2mg"
   },
   {
-    "name": "PHARMAQO Labs TB-500 (Thymosin Beta-4) 5mg Tissue Repair Peptide",
+    "name": "TB-500 (Thymosin Beta-4) 5mg Tissue Repair Peptide",
     "category": "PHARMAQO Labs - HGH & PEPTIDES",
     "categorySlug": "pharmaqo-labs-hgh-peptides",
     "dosage": "5mg",
@@ -4388,7 +4388,7 @@
     "imageFolder": "public/products/pharmaqo-hgh-peptides/09-tb-500-5mg"
   },
   {
-    "name": "PHARMAQO Labs Melanotan II (MT-2) 10mg Peptide",
+    "name": "Melanotan II (MT-2) 10mg Peptide",
     "category": "PHARMAQO Labs - HGH & PEPTIDES",
     "categorySlug": "pharmaqo-labs-hgh-peptides",
     "dosage": "10mg",
@@ -4419,7 +4419,7 @@
     "imageFolder": "public/products/pharmaqo-hgh-peptides/10-melanotan-ii-10mg"
   },
   {
-    "name": "PHARMAQO Labs HCG 5000 IU (Human Chorionic Gonadotropin) + Water",
+    "name": "HCG 5000 IU (Human Chorionic Gonadotropin) + Water",
     "category": "PHARMAQO Labs - HGH & PEPTIDES",
     "categorySlug": "pharmaqo-labs-hgh-peptides",
     "dosage": "5000 IU",
@@ -4450,7 +4450,7 @@
     "imageFolder": "public/products/pharmaqo-hgh-peptides/11-hcg-5000iu"
   },
   {
-    "name": "PHARMAQO Labs Tirzepatide 10mg Dual GIP / GLP-1 Receptor Agonist",
+    "name": "Tirzepatide 10mg Dual GIP / GLP-1 Receptor Agonist",
     "category": "PHARMAQO Labs - HGH & PEPTIDES",
     "categorySlug": "pharmaqo-labs-hgh-peptides",
     "dosage": "10mg",
@@ -4482,7 +4482,7 @@
   },
   {
     "id": "pharmaqo-416",
-    "name": "PHARMAQO Labs 1-Testosterone Cypionate (1-Testosterone Cypionate (Dihydroboldenone / DHB) 100mg/ml)",
+    "name": "1-Testosterone Cypionate (1-Testosterone Cypionate (Dihydroboldenone / DHB) 100mg/ml)",
     "category": "PHARMAQO Labs - Injectables",
     "categorySlug": "pharmaqo-labs-injectables",
     "dosage": "100mg/ml",
@@ -4511,7 +4511,7 @@
   },
   {
     "id": "pharmaqo-417",
-    "name": "PHARMAQO Labs Androbolan 400 (Testosterone Enanthate 200mg, Trenbolone Enanthate 100mg, Drostanolone Enanthate 100mg)",
+    "name": "Androbolan 400 (Testosterone Enanthate 200mg, Trenbolone Enanthate 100mg, Drostanolone Enanthate 100mg)",
     "category": "PHARMAQO Labs - Injectables",
     "categorySlug": "pharmaqo-labs-injectables",
     "dosage": "400mg/ml",
@@ -4540,7 +4540,7 @@
   },
   {
     "id": "pharmaqo-418",
-    "name": "PHARMAQO Labs Boldenone 300 (Boldenone Undecylenate (Equipoise) 300mg/ml)",
+    "name": "Boldenone 300 (Boldenone Undecylenate (Equipoise) 300mg/ml)",
     "category": "PHARMAQO Labs - Injectables",
     "categorySlug": "pharmaqo-labs-injectables",
     "dosage": "300mg/ml",
@@ -4569,7 +4569,7 @@
   },
   {
     "id": "pharmaqo-419",
-    "name": "PHARMAQO Labs Dianabolan 50 (Methandienone (Injectable Dianabol) 50mg/ml)",
+    "name": "Dianabolan 50 (Methandienone (Injectable Dianabol) 50mg/ml)",
     "category": "PHARMAQO Labs - Injectables",
     "categorySlug": "pharmaqo-labs-injectables",
     "dosage": "50mg/ml",
@@ -4598,7 +4598,7 @@
   },
   {
     "id": "pharmaqo-420",
-    "name": "PHARMAQO Labs Drostanolone-E 200 (Drostanolone Enanthate (Masteron Enanthate) 200mg/ml)",
+    "name": "Drostanolone-E 200 (Drostanolone Enanthate (Masteron Enanthate) 200mg/ml)",
     "category": "PHARMAQO Labs - Injectables",
     "categorySlug": "pharmaqo-labs-injectables",
     "dosage": "200mg/ml",
@@ -4627,7 +4627,7 @@
   },
   {
     "id": "pharmaqo-421",
-    "name": "PHARMAQO Labs Drostanolone-P 100 (Drostanolone Propionate (Masteron Propionate) 100mg/ml)",
+    "name": "Drostanolone-P 100 (Drostanolone Propionate (Masteron Propionate) 100mg/ml)",
     "category": "PHARMAQO Labs - Injectables",
     "categorySlug": "pharmaqo-labs-injectables",
     "dosage": "100mg/ml",
@@ -4656,7 +4656,7 @@
   },
   {
     "id": "pharmaqo-422",
-    "name": "PHARMAQO Labs EQ-Test 500 (Boldenone Undecylenate 250mg, Testosterone Enanthate 250mg)",
+    "name": "EQ-Test 500 (Boldenone Undecylenate 250mg, Testosterone Enanthate 250mg)",
     "category": "PHARMAQO Labs - Injectables",
     "categorySlug": "pharmaqo-labs-injectables",
     "dosage": "500mg/ml",
@@ -4685,7 +4685,7 @@
   },
   {
     "id": "pharmaqo-423",
-    "name": "PHARMAQO Labs EQ-TREN 400 (Boldenone Undecylenate 200mg, Trenbolone Enanthate 200mg)",
+    "name": "EQ-TREN 400 (Boldenone Undecylenate 200mg, Trenbolone Enanthate 200mg)",
     "category": "PHARMAQO Labs - Injectables",
     "categorySlug": "pharmaqo-labs-injectables",
     "dosage": "400mg/ml",
@@ -4714,7 +4714,7 @@
   },
   {
     "id": "pharmaqo-424",
-    "name": "PHARMAQO Labs ETT 500 (Testosterone Enanthate 200mg, Boldenone 200mg, Trenbolone Enanthate 100mg)",
+    "name": "ETT 500 (Testosterone Enanthate 200mg, Boldenone 200mg, Trenbolone Enanthate 100mg)",
     "category": "PHARMAQO Labs - Injectables",
     "categorySlug": "pharmaqo-labs-injectables",
     "dosage": "500mg/ml",
@@ -4743,7 +4743,7 @@
   },
   {
     "id": "pharmaqo-425",
-    "name": "PHARMAQO Labs Fastrip 150 mg (Testosterone Propionate 50mg, Trenbolone Acetate 50mg, Drostanolone Propionate 50mg)",
+    "name": "Fastrip 150 mg (Testosterone Propionate 50mg, Trenbolone Acetate 50mg, Drostanolone Propionate 50mg)",
     "category": "PHARMAQO Labs - Injectables",
     "categorySlug": "pharmaqo-labs-injectables",
     "dosage": "150mg/ml",
@@ -4772,7 +4772,7 @@
   },
   {
     "id": "pharmaqo-426",
-    "name": "PHARMAQO Labs MENT 50mg (Trestolone Acetate (MENT) 50mg/ml)",
+    "name": "MENT 50mg (Trestolone Acetate (MENT) 50mg/ml)",
     "category": "PHARMAQO Labs - Injectables",
     "categorySlug": "pharmaqo-labs-injectables",
     "dosage": "50mg/ml",
@@ -4801,7 +4801,7 @@
   },
   {
     "id": "pharmaqo-427",
-    "name": "PHARMAQO Labs Methyltrienolone-1 (Methyltrienolone (Metribolone / Oral Tren) 1mg/ml)",
+    "name": "Methyltrienolone-1 (Methyltrienolone (Metribolone / Oral Tren) 1mg/ml)",
     "category": "PHARMAQO Labs - Injectables",
     "categorySlug": "pharmaqo-labs-injectables",
     "dosage": "1mg/ml",
@@ -4830,7 +4830,7 @@
   },
   {
     "id": "pharmaqo-428",
-    "name": "PHARMAQO Labs MULTI ESTER TREN 200 (Trenbolone Acetate 50mg, Trenbolone Hex 50mg, Trenbolone Enanthate 100mg (Tri-Tren))",
+    "name": "MULTI ESTER TREN 200 (Trenbolone Acetate 50mg, Trenbolone Hex 50mg, Trenbolone Enanthate 100mg (Tri-Tren))",
     "category": "PHARMAQO Labs - Injectables",
     "categorySlug": "pharmaqo-labs-injectables",
     "dosage": "200mg/ml",
@@ -4859,7 +4859,7 @@
   },
   {
     "id": "pharmaqo-429",
-    "name": "PHARMAQO Labs Nandrolone-D 300 mg (Nandrolone Decanoate (Deca Durabolin) 300mg/ml)",
+    "name": "Nandrolone-D 300 mg (Nandrolone Decanoate (Deca Durabolin) 300mg/ml)",
     "category": "PHARMAQO Labs - Injectables",
     "categorySlug": "pharmaqo-labs-injectables",
     "dosage": "300mg/ml",
@@ -4888,7 +4888,7 @@
   },
   {
     "id": "pharmaqo-430",
-    "name": "PHARMAQO Labs Nandrolone P-100 (Nandrolone Phenylpropionate (NPP) 100mg/ml)",
+    "name": "Nandrolone P-100 (Nandrolone Phenylpropionate (NPP) 100mg/ml)",
     "category": "PHARMAQO Labs - Injectables",
     "categorySlug": "pharmaqo-labs-injectables",
     "dosage": "100mg/ml",
@@ -4917,7 +4917,7 @@
   },
   {
     "id": "pharmaqo-431",
-    "name": "PHARMAQO Labs Oxydrol 50 (Oxymetholone (Injectable Anadrol) 50mg/ml)",
+    "name": "Oxydrol 50 (Oxymetholone (Injectable Anadrol) 50mg/ml)",
     "category": "PHARMAQO Labs - Injectables",
     "categorySlug": "pharmaqo-labs-injectables",
     "dosage": "50mg/ml",
@@ -4946,7 +4946,7 @@
   },
   {
     "id": "pharmaqo-432",
-    "name": "PHARMAQO Labs Primobolan Depot 100 (Methenolone Enanthate (Primobolan) 100mg/ml)",
+    "name": "Primobolan Depot 100 (Methenolone Enanthate (Primobolan) 100mg/ml)",
     "category": "PHARMAQO Labs - Injectables",
     "categorySlug": "pharmaqo-labs-injectables",
     "dosage": "100mg/ml",
@@ -4975,7 +4975,7 @@
   },
   {
     "id": "pharmaqo-433",
-    "name": "PHARMAQO Labs Primobolan Depot 175 (Methenolone Enanthate (Primobolan High Potency) 175mg/ml)",
+    "name": "Primobolan Depot 175 (Methenolone Enanthate (Primobolan High Potency) 175mg/ml)",
     "category": "PHARMAQO Labs - Injectables",
     "categorySlug": "pharmaqo-labs-injectables",
     "dosage": "175mg/ml",
@@ -5004,7 +5004,7 @@
   },
   {
     "id": "pharmaqo-434",
-    "name": "PHARMAQO Labs Stanozol-AQ 100 mg (Stanozolol Aqueous Water Suspension (Winstrol) 100mg/ml)",
+    "name": "Stanozol-AQ 100 mg (Stanozolol Aqueous Water Suspension (Winstrol) 100mg/ml)",
     "category": "PHARMAQO Labs - Injectables",
     "categorySlug": "pharmaqo-labs-injectables",
     "dosage": "100mg/ml",
@@ -5033,7 +5033,7 @@
   },
   {
     "id": "pharmaqo-435",
-    "name": "PHARMAQO Labs Superbolan 400 (Testosterone Enanthate 200mg, Nandrolone Decanoate 200mg)",
+    "name": "Superbolan 400 (Testosterone Enanthate 200mg, Nandrolone Decanoate 200mg)",
     "category": "PHARMAQO Labs - Injectables",
     "categorySlug": "pharmaqo-labs-injectables",
     "dosage": "400mg/ml",
@@ -5062,7 +5062,7 @@
   },
   {
     "id": "pharmaqo-436",
-    "name": "PHARMAQO Labs Superdrol 25 (Methasterone (Injectable Superdrol) 25mg/ml)",
+    "name": "Superdrol 25 (Methasterone (Injectable Superdrol) 25mg/ml)",
     "category": "PHARMAQO Labs - Injectables",
     "categorySlug": "pharmaqo-labs-injectables",
     "dosage": "25mg/ml",
@@ -5091,7 +5091,7 @@
   },
   {
     "id": "pharmaqo-437",
-    "name": "PHARMAQO Labs SuperSus 400 (Multi-Ester Testosterone Compound (Super Sustanon) 400mg/ml)",
+    "name": "SuperSus 400 (Multi-Ester Testosterone Compound (Super Sustanon) 400mg/ml)",
     "category": "PHARMAQO Labs - Injectables",
     "categorySlug": "pharmaqo-labs-injectables",
     "dosage": "400mg/ml",
@@ -5120,7 +5120,7 @@
   },
   {
     "id": "pharmaqo-438",
-    "name": "PHARMAQO Labs Sustanon 250 (Testosterone Blend (Prop 30mg, Phenylprop 60mg, Isocaproate 60mg, Decanoate 100mg))",
+    "name": "Sustanon 250 (Testosterone Blend (Prop 30mg, Phenylprop 60mg, Isocaproate 60mg, Decanoate 100mg))",
     "category": "PHARMAQO Labs - Injectables",
     "categorySlug": "pharmaqo-labs-injectables",
     "dosage": "250mg/ml",
@@ -5149,7 +5149,7 @@
   },
   {
     "id": "pharmaqo-439",
-    "name": "PHARMAQO Labs Testosterone-AQ 50 (Testosterone Base Aqueous Water Suspension 50mg/ml)",
+    "name": "Testosterone-AQ 50 (Testosterone Base Aqueous Water Suspension 50mg/ml)",
     "category": "PHARMAQO Labs - Injectables",
     "categorySlug": "pharmaqo-labs-injectables",
     "dosage": "50mg/ml",
@@ -5178,7 +5178,7 @@
   },
   {
     "id": "pharmaqo-440",
-    "name": "PHARMAQO Labs Testosterone-C 200 (Testosterone Cypionate 200mg/ml)",
+    "name": "Testosterone-C 200 (Testosterone Cypionate 200mg/ml)",
     "category": "PHARMAQO Labs - Injectables",
     "categorySlug": "pharmaqo-labs-injectables",
     "dosage": "200mg/ml",
@@ -5207,7 +5207,7 @@
   },
   {
     "id": "pharmaqo-441",
-    "name": "PHARMAQO Labs Testosterone-E 300 (Testosterone Enanthate 300mg/ml)",
+    "name": "Testosterone-E 300 (Testosterone Enanthate 300mg/ml)",
     "category": "PHARMAQO Labs - Injectables",
     "categorySlug": "pharmaqo-labs-injectables",
     "dosage": "300mg/ml",
@@ -5236,7 +5236,7 @@
   },
   {
     "id": "pharmaqo-442",
-    "name": "PHARMAQO Labs Testosterone-P 100 (Testosterone Propionate 100mg/ml)",
+    "name": "Testosterone-P 100 (Testosterone Propionate 100mg/ml)",
     "category": "PHARMAQO Labs - Injectables",
     "categorySlug": "pharmaqo-labs-injectables",
     "dosage": "100mg/ml",
@@ -5265,7 +5265,7 @@
   },
   {
     "id": "pharmaqo-443",
-    "name": "PHARMAQO Labs Trenbolone A 100 (Trenbolone Acetate 100mg/ml)",
+    "name": "Trenbolone A 100 (Trenbolone Acetate 100mg/ml)",
     "category": "PHARMAQO Labs - Injectables",
     "categorySlug": "pharmaqo-labs-injectables",
     "dosage": "100mg/ml",
@@ -5294,7 +5294,7 @@
   },
   {
     "id": "pharmaqo-444",
-    "name": "PHARMAQO Labs Trenbolone-AQ 50 (Trenbolone Base Aqueous Water Suspension 50mg/ml)",
+    "name": "Trenbolone-AQ 50 (Trenbolone Base Aqueous Water Suspension 50mg/ml)",
     "category": "PHARMAQO Labs - Injectables",
     "categorySlug": "pharmaqo-labs-injectables",
     "dosage": "50mg/ml",
@@ -5323,7 +5323,7 @@
   },
   {
     "id": "pharmaqo-445",
-    "name": "PHARMAQO Labs Trenbolone-E 200 mg (Trenbolone Enanthate 200mg/ml)",
+    "name": "Trenbolone-E 200 mg (Trenbolone Enanthate 200mg/ml)",
     "category": "PHARMAQO Labs - Injectables",
     "categorySlug": "pharmaqo-labs-injectables",
     "dosage": "200mg/ml",
@@ -5352,7 +5352,7 @@
   },
   {
     "id": "pharmaqo-446",
-    "name": "PHARMAQO Labs Trenbolone-Hexy 100 (Trenbolone Hexahydrobenzylcarbonate (Parabolan) 100mg/ml)",
+    "name": "Trenbolone-Hexy 100 (Trenbolone Hexahydrobenzylcarbonate (Parabolan) 100mg/ml)",
     "category": "PHARMAQO Labs - Injectables",
     "categorySlug": "pharmaqo-labs-injectables",
     "dosage": "100mg/ml",
@@ -5381,7 +5381,7 @@
   },
   {
     "id": "pharmaqo-447",
-    "name": "PHARMAQO Labs Tri Ester Test 400 (Testosterone Acetate 50mg, Testosterone Cypionate 175mg, Testosterone Enanthate 175mg)",
+    "name": "Tri Ester Test 400 (Testosterone Acetate 50mg, Testosterone Cypionate 175mg, Testosterone Enanthate 175mg)",
     "category": "PHARMAQO Labs - Injectables",
     "categorySlug": "pharmaqo-labs-injectables",
     "dosage": "400mg/ml",
@@ -25038,7 +25038,7 @@
   },
   {
     "id": "pharmaqo-oral-01-anadrol-50mg",
-    "name": "PHARMAQO Labs Anadrol 50mg",
+    "name": "Anadrol 50mg",
     "genericName": "Oxymetholone 50mg",
     "brand": "PHARMAQO Labs",
     "category": "PHARMAQO Labs - Orals",
@@ -25074,7 +25074,7 @@
   },
   {
     "id": "pharmaqo-oral-02-anavar-10mg",
-    "name": "PHARMAQO Labs Anavar 10mg",
+    "name": "Anavar 10mg",
     "genericName": "Oxandrolone 10mg",
     "brand": "PHARMAQO Labs",
     "category": "PHARMAQO Labs - Orals",
@@ -25110,7 +25110,7 @@
   },
   {
     "id": "pharmaqo-oral-03-anavar-50mg",
-    "name": "PHARMAQO Labs Anavar 50mg",
+    "name": "Anavar 50mg",
     "genericName": "Oxandrolone 50mg",
     "brand": "PHARMAQO Labs",
     "category": "PHARMAQO Labs - Orals",
@@ -25146,7 +25146,7 @@
   },
   {
     "id": "pharmaqo-oral-04-arimidex-1mg",
-    "name": "PHARMAQO Labs Arimidex 1mg",
+    "name": "Arimidex 1mg",
     "genericName": "Anastrozole 1mg",
     "brand": "PHARMAQO Labs",
     "category": "PHARMAQO Labs - Orals",
@@ -25181,7 +25181,7 @@
   },
   {
     "id": "pharmaqo-oral-05-caber-1mg",
-    "name": "PHARMAQO Labs Caber 1mg",
+    "name": "Caber 1mg",
     "genericName": "Cabergoline 1mg",
     "brand": "PHARMAQO Labs",
     "category": "PHARMAQO Labs - Orals",
@@ -25216,7 +25216,7 @@
   },
   {
     "id": "pharmaqo-oral-06-clenbuterol-40mcg",
-    "name": "PHARMAQO Labs Clenbuterol 40mcg",
+    "name": "Clenbuterol 40mcg",
     "genericName": "Clenbuterol Hydrochloride 40mcg",
     "brand": "PHARMAQO Labs",
     "category": "PHARMAQO Labs - Orals",
@@ -25251,7 +25251,7 @@
   },
   {
     "id": "pharmaqo-oral-07-clomid-50mg",
-    "name": "PHARMAQO Labs Clomid 50mg",
+    "name": "Clomid 50mg",
     "genericName": "Clomiphene Citrate 50mg",
     "brand": "PHARMAQO Labs",
     "category": "PHARMAQO Labs - Orals",
@@ -25286,7 +25286,7 @@
   },
   {
     "id": "pharmaqo-oral-08-dapoxetine-tablets-60mg",
-    "name": "PHARMAQO Labs Dapoxetine Tablets 60mg",
+    "name": "Dapoxetine Tablets 60mg",
     "genericName": "Dapoxetine 60mg",
     "brand": "PHARMAQO Labs",
     "category": "PHARMAQO Labs - Orals",
@@ -25321,7 +25321,7 @@
   },
   {
     "id": "pharmaqo-oral-09-dianabol-10mg",
-    "name": "PHARMAQO Labs Dianabol 10mg",
+    "name": "Dianabol 10mg",
     "genericName": "Methandienone (Dianabol) 10mg",
     "brand": "PHARMAQO Labs",
     "category": "PHARMAQO Labs - Orals",
@@ -25358,7 +25358,7 @@
   },
   {
     "id": "pharmaqo-oral-10-fermaprovi-5mg",
-    "name": "PHARMAQO Labs FermaProvi 5mg",
+    "name": "FermaProvi 5mg",
     "genericName": "Mesterolone 5mg",
     "brand": "PHARMAQO Labs",
     "category": "PHARMAQO Labs - Orals",
@@ -25393,7 +25393,7 @@
   },
   {
     "id": "pharmaqo-oral-11-fermavar-2-5mg",
-    "name": "PHARMAQO Labs Fermavar 2.5mg",
+    "name": "Fermavar 2.5mg",
     "genericName": "Oxandrolone (Fermavar) 2.5mg",
     "brand": "PHARMAQO Labs",
     "category": "PHARMAQO Labs - Orals",
@@ -25428,7 +25428,7 @@
   },
   {
     "id": "pharmaqo-oral-12-fermawin-2-5mg",
-    "name": "PHARMAQO Labs FermaWin 2.5mg",
+    "name": "FermaWin 2.5mg",
     "genericName": "Stanozolol 2.5mg",
     "brand": "PHARMAQO Labs",
     "category": "PHARMAQO Labs - Orals",
@@ -25464,7 +25464,7 @@
   },
   {
     "id": "pharmaqo-oral-13-halotestin-10mg",
-    "name": "PHARMAQO Labs Halotestin 10mg",
+    "name": "Halotestin 10mg",
     "genericName": "Fluoxymesterone 10mg",
     "brand": "PHARMAQO Labs",
     "category": "PHARMAQO Labs - Orals",
@@ -25499,7 +25499,7 @@
   },
   {
     "id": "pharmaqo-oral-14-pct-102-5mg",
-    "name": "PHARMAQO Labs PCT 102.5mg",
+    "name": "PCT 102.5mg",
     "genericName": "Multi-Compound Post-Cycle Therapy (PCT) Blend",
     "brand": "PHARMAQO Labs",
     "category": "PHARMAQO Labs - Orals",
@@ -25534,7 +25534,7 @@
   },
   {
     "id": "pharmaqo-oral-15-primobol-5mg",
-    "name": "PHARMAQO Labs Primobol 5mg",
+    "name": "Primobol 5mg",
     "genericName": "Methenolone Acetate 5mg",
     "brand": "PHARMAQO Labs",
     "category": "PHARMAQO Labs - Orals",
@@ -25569,7 +25569,7 @@
   },
   {
     "id": "pharmaqo-oral-16-proviron-25mg",
-    "name": "PHARMAQO Labs Proviron 25mg",
+    "name": "Proviron 25mg",
     "genericName": "Mesterolone 25mg",
     "brand": "PHARMAQO Labs",
     "category": "PHARMAQO Labs - Orals",
@@ -25604,7 +25604,7 @@
   },
   {
     "id": "pharmaqo-oral-17-qoagra-100mg",
-    "name": "PHARMAQO Labs QOAGRA 100mg",
+    "name": "QOAGRA 100mg",
     "genericName": "Sildenafil Citrate 100mg",
     "brand": "PHARMAQO Labs",
     "category": "PHARMAQO Labs - Orals",
@@ -25639,7 +25639,7 @@
   },
   {
     "id": "pharmaqo-oral-18-super-lean-tab-100mg",
-    "name": "PHARMAQO Labs Super Lean Tab 100mg",
+    "name": "Super Lean Tab 100mg",
     "genericName": "Turinabol 33mg + Stanozolol 33mg + Oxandrolone 33mg + Methyltrienolone 1mg",
     "brand": "PHARMAQO Labs",
     "category": "PHARMAQO Labs - Orals",
@@ -25676,7 +25676,7 @@
   },
   {
     "id": "pharmaqo-oral-19-superdrol-10mg",
-    "name": "PHARMAQO Labs Superdrol 10mg",
+    "name": "Superdrol 10mg",
     "genericName": "Methasterone (Superdrol) 10mg",
     "brand": "PHARMAQO Labs",
     "category": "PHARMAQO Labs - Orals",
@@ -25711,7 +25711,7 @@
   },
   {
     "id": "pharmaqo-oral-20-t3-25mcg",
-    "name": "PHARMAQO Labs T3 25mcg",
+    "name": "T3 25mcg",
     "genericName": "Liothyronine Sodium (T3) 25mcg",
     "brand": "PHARMAQO Labs",
     "category": "PHARMAQO Labs - Orals",
@@ -25746,7 +25746,7 @@
   },
   {
     "id": "pharmaqo-oral-21-tadalafil-20mg",
-    "name": "PHARMAQO Labs Tadalafil 20mg",
+    "name": "Tadalafil 20mg",
     "genericName": "Tadalafil 20mg",
     "brand": "PHARMAQO Labs",
     "category": "PHARMAQO Labs - Orals",
@@ -25781,7 +25781,7 @@
   },
   {
     "id": "pharmaqo-oral-22-tamoxifen-20mg",
-    "name": "PHARMAQO Labs Tamoxifen 20mg",
+    "name": "Tamoxifen 20mg",
     "genericName": "Tamoxifen Citrate 20mg",
     "brand": "PHARMAQO Labs",
     "category": "PHARMAQO Labs - Orals",
@@ -25816,7 +25816,7 @@
   },
   {
     "id": "pharmaqo-oral-23-turinabol-10mg",
-    "name": "PHARMAQO Labs Turinabol 10mg",
+    "name": "Turinabol 10mg",
     "genericName": "Chlorodehydromethyltestosterone (Turinabol) 10mg",
     "brand": "PHARMAQO Labs",
     "category": "PHARMAQO Labs - Orals",
@@ -25851,7 +25851,7 @@
   },
   {
     "id": "pharmaqo-oral-24-winstrol-10mg",
-    "name": "PHARMAQO Labs Winstrol 10mg",
+    "name": "Winstrol 10mg",
     "genericName": "Stanozolol 10mg",
     "brand": "PHARMAQO Labs",
     "category": "PHARMAQO Labs - Orals",
@@ -25886,7 +25886,7 @@
   },
   {
     "id": "pharmaqo-oral-25-winstrol-50mg",
-    "name": "PHARMAQO Labs Winstrol 50mg",
+    "name": "Winstrol 50mg",
     "genericName": "Stanozolol 50mg",
     "brand": "PHARMAQO Labs",
     "category": "PHARMAQO Labs - Orals",
@@ -25921,7 +25921,7 @@
   },
   {
     "id": "pharmaqo-oral-26-xxx-tabs-99mg",
-    "name": "PHARMAQO Labs XXX Tabs 99mg",
+    "name": "XXX Tabs 99mg",
     "genericName": "Multi-Compound Male Vitality & Performance Blend",
     "brand": "PHARMAQO Labs",
     "category": "PHARMAQO Labs - Orals",
