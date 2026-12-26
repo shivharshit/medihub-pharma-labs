@@ -66,7 +66,7 @@ const brandConfigs = {
     badgeClass: 'bg-blue-50 text-blue-800 border-blue-200/80',
     iconClass: 'bg-gradient-to-br from-[#0b2e59] to-[#1d4ed8] text-white',
     borderHover: 'hover:border-blue-400/80 hover:shadow-blue-900/10',
-    tag: '54 Formulations Catalog'
+    tag: '66 Formulations Catalog'
   },
   'wholesale-peptides-china': {
     badge: 'Janoshik Verified',
